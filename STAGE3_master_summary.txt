@@ -1,0 +1,256 @@
+========================================================================================
+  STAGE 3 MASTER SUMMARY — AF gene-level decomposition + PTSD-epi bridge
+========================================================================================
+  Source folder : /content/094HvB_results
+  Generated     : 2026-08-30 09:40:04
+  Trait(s)      : af
+  Gene sets     : 41
+  Gene table    : all_genes_all_genesets.csv
+  Meta-Z column : Z_af   |   tissue Z columns: 3
+  Curated GMT built : /content/094HvB_results/stage3/PTSD_EPI_curated.gmt
+  Curated GMT used  : /content/094HvB_results/stage3/PTSD_EPI_curated.gmt
+  Per-panel cap     : 80 genes (oversized panels dropped individually)
+
+  RUN PARAMETERS (from manifest):
+    n_perm=10000  robust=True  bootstrap=True  seed=42  influence_threshold_pct=20.0
+
+  THRESHOLDS:
+    |Stouffer Z| > 1.96 | permutation p < 0.05 | cross-pathway FDR < 0.05
+
+  STATISTICAL CAVEAT:
+    Stouffer meta-Z (across tissues) and pathway aggregation assume approximate
+    independence; TWAS shares GWAS + correlated expression models, so these Z are
+    prioritisation scores, NOT independent genome-wide gene p-values.
+
+  DATA/SELECTION LOG:
+    ⚠ build_curated_gmt: kept 'PTSD_EPI_PROMOTER_x_LIT' (7 genes)
+    ⚠ build_curated_gmt: kept 'PTSD_EPI_LITERATURE' (35 genes)
+    ⚠ build_curated_gmt: wrote PTSD_EPI_curated.gmt (2 panel(s)) from /content/PTSD_EPI_gene_sets.gmt
+    ⚠ PTSD GMT accepted 'PTSD_EPI_curated.gmt' — panels kept: PTSD_EPI_PROMOTER_x_LIT(7), PTSD_EPI_LITERATURE(35)
+
+========================================================================================
+  [1] PATHWAY-LEVEL AF ENRICHMENT
+========================================================================================
+  Cross-pathway FDR-significant : PI3K_AKT_SIGNALING_PATHWAY
+  Suggestive (perm p<0.05 or |Z|>1.96) : 25
+
+  Top pathways by |Stouffer Z|:
+    • PI3K_AKT_SIGNALING_PATHWAY: Z=7.222 CI95=[2.89,11.62]  perm_p=0.0012  FDR=0.0492  cov=74.0%  n=262
+    • DOPAMINERGIC_SYNAPSE: Z=6.946 CI95=[2.37,12.30]  perm_p=0.0027  FDR=0.05535  cov=75.8%  n=100
+    • GNRH_SECRETION: Z=5.503 CI95=[-0.96,12.42]  perm_p=0.0153  FDR=0.1389  cov=75.0%  n=48
+    • CIRCADIAN_ENTRAINMENT: Z=5.405 CI95=[0.15,10.82]  perm_p=0.0178  FDR=0.1389  cov=70.1%  n=68
+    • NEUROTROPHIN_SIGNALING_PATHWAY: Z=5.395 CI95=[1.24,9.78]  perm_p=0.0155  FDR=0.1389  cov=88.2%  n=105
+    • AMPHETAMINE_ADDICTION: Z=5.018 CI95=[0.41,10.16]  perm_p=0.0266  FDR=0.1389  cov=65.2%  n=45
+    • ALCOHOLISM: Z=4.907 CI95=[0.27,10.04]  perm_p=0.0271  FDR=0.1389  cov=43.5%  n=81
+    • RAS_SIGNALING_PATHWAY: Z=4.896 CI95=[0.74,9.17]  perm_p=0.0267  FDR=0.1389  cov=76.7%  n=178
+    • HUMAN_PAPILLOMAVIRUS_INFECTION: Z=4.448 CI95=[0.64,8.32]  perm_p=0.0494  FDR=0.2005  cov=77.0%  n=255
+    • RELAXIN_SIGNALING_PATHWAY: Z=4.343 CI95=[-0.18,8.82]  perm_p=0.05439  FDR=0.2005  cov=80.6%  n=104
+    • PATHWAYS_IN_CANCER: Z=4.329 CI95=[-0.10,8.78]  perm_p=0.05029  FDR=0.2005  cov=78.2%  n=415
+    • BREAST_CANCER: Z=4.232 CI95=[-1.13,9.82]  perm_p=0.05869  FDR=0.2005  cov=76.9%  n=113
+    • CHOLINERGIC_SYNAPSE: Z=4.039 CI95=[0.01,8.11]  perm_p=0.07099  FDR=0.2239  cov=75.2%  n=85
+    • GASTRIC_CANCER: Z=3.846 CI95=[-0.98,8.62]  perm_p=0.08609  FDR=0.2521  cov=76.5%  n=114
+    • COCAINE_ADDICTION: Z=3.763 CI95=[0.52,7.32]  perm_p=0.09339  FDR=0.2553  cov=67.3%  n=33
+
+========================================================================================
+  [2] RECURRENT AF GENES ACROSS PRIORITISED PATHWAYS
+========================================================================================
+  1179 genes appear in prioritised pathways. Top 25 by recurrence×|Z|:
+    • MAPK3: in 21 set(s)  |Z|max=6.41  meanZ=-6.41  dir_consistency=1.00  (#|Z|>1.96=21)
+    • MAPK1: in 21 set(s)  |Z|max=1.27  meanZ=-1.27  dir_consistency=1.00  (#|Z|>1.96=0)
+    • RAF1: in 19 set(s)  |Z|max=8.02  meanZ=+8.02  dir_consistency=1.00  (#|Z|>1.96=19)
+    • MAP2K1: in 19 set(s)  |Z|max=1.21  meanZ=-1.21  dir_consistency=1.00  (#|Z|>1.96=0)
+    • NRAS: in 18 set(s)  |Z|max=0.43  meanZ=+0.43  dir_consistency=1.00  (#|Z|>1.96=0)
+    • HRAS: in 18 set(s)  |Z|max=0.21  meanZ=-0.21  dir_consistency=1.00  (#|Z|>1.96=0)
+    • PIK3R3: in 16 set(s)  |Z|max=4.01  meanZ=+4.01  dir_consistency=1.00  (#|Z|>1.96=16)
+    • AKT2: in 16 set(s)  |Z|max=3.81  meanZ=+3.81  dir_consistency=1.00  (#|Z|>1.96=16)
+    • MAP2K2: in 16 set(s)  |Z|max=2.53  meanZ=-2.53  dir_consistency=1.00  (#|Z|>1.96=16)
+    • PIK3R2: in 16 set(s)  |Z|max=2.32  meanZ=+2.32  dir_consistency=1.00  (#|Z|>1.96=16)
+    • PIK3CD: in 16 set(s)  |Z|max=2.14  meanZ=+2.14  dir_consistency=1.00  (#|Z|>1.96=16)
+    • AKT1: in 16 set(s)  |Z|max=1.42  meanZ=+1.42  dir_consistency=1.00  (#|Z|>1.96=0)
+    • AKT3: in 16 set(s)  |Z|max=0.58  meanZ=+0.58  dir_consistency=1.00  (#|Z|>1.96=0)
+    • PIK3CA: in 16 set(s)  |Z|max=0.37  meanZ=+0.37  dir_consistency=1.00  (#|Z|>1.96=0)
+    • PIK3CB: in 16 set(s)  |Z|max=0.25  meanZ=-0.25  dir_consistency=1.00  (#|Z|>1.96=0)
+    • PRKCA: in 14 set(s)  |Z|max=1.49  meanZ=+1.49  dir_consistency=1.00  (#|Z|>1.96=0)
+    • PRKACB: in 14 set(s)  |Z|max=1.33  meanZ=+1.33  dir_consistency=1.00  (#|Z|>1.96=0)
+    • PRKACA: in 14 set(s)  |Z|max=0.48  meanZ=+0.48  dir_consistency=1.00  (#|Z|>1.96=0)
+    • ADCY5: in 13 set(s)  |Z|max=2.60  meanZ=+2.60  dir_consistency=1.00  (#|Z|>1.96=13)
+    • GNAI2: in 13 set(s)  |Z|max=1.21  meanZ=-1.21  dir_consistency=1.00  (#|Z|>1.96=0)
+    • GNAS: in 13 set(s)  |Z|max=1.16  meanZ=+1.16  dir_consistency=1.00  (#|Z|>1.96=0)
+    • GNAI1: in 13 set(s)  |Z|max=1.11  meanZ=+1.11  dir_consistency=1.00  (#|Z|>1.96=0)
+    • GNAI3: in 13 set(s)  |Z|max=0.35  meanZ=+0.35  dir_consistency=1.00  (#|Z|>1.96=0)
+    • GRB2: in 12 set(s)  |Z|max=3.52  meanZ=-3.52  dir_consistency=1.00  (#|Z|>1.96=12)
+    • EGFR: in 12 set(s)  |Z|max=0.74  meanZ=-0.74  dir_consistency=1.00  (#|Z|>1.96=0)
+
+========================================================================================
+  [3] PI3K_AKT_SIGNALING_PATHWAY: SPECIFICITY & SIGNAL CONCENTRATION
+========================================================================================
+  Genes in pathway            : 262
+  Relatively PI3K-specific    : 31
+  Shared with other prioritised pathways : 231
+  Signal concentration (genes to reach cumulative |Z| fraction):
+      50% of |signal| reached by 49 gene(s)
+      80% of |signal| reached by 122 gene(s)
+      90% of |signal| reached by 161 gene(s)
+  Top contributing genes:
+      ERBB2        Z=+14.47  cum=0.03 [shared]
+      IL6R         Z=+13.53  cum=0.06 [shared]
+      GNB4         Z=+11.16  cum=0.09 [shared]
+      MLST8        Z=+8.57  cum=0.11 [specific]
+      RPS6KB2      Z=-8.31  cum=0.13 [shared]
+      RAF1         Z=+8.02  cum=0.14 [shared]
+      CCND2        Z=+7.68  cum=0.16 [shared]
+      MAPK3        Z=-6.41  cum=0.18 [shared]
+      ITGA9        Z=+6.03  cum=0.19 [shared]
+      EFNA1        Z=+5.67  cum=0.20 [shared]
+      FGFR2        Z=-5.36  cum=0.21 [shared]
+      CDKN1A       Z=+5.34  cum=0.23 [shared]
+  → Interpretation: signal is carried largely by SHARED signaling genes;
+    better framed as a broad PI3K/MAPK growth-survival module than a PI3K-exclusive hit.
+
+========================================================================================
+  [4] LEAVE-ONE-OUT ROBUSTNESS (prioritised pathways)
+========================================================================================
+    • CAMP_SIGNALING_PATHWAY: SOME_INFLUENCE  (influential=9/163, sign-flips=0, max%Δ=27.4)
+    • SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_STEM_CELLS: SOME_INFLUENCE  (influential=9/104, sign-flips=0, max%Δ=46.7)
+    • OXYTOCIN_SIGNALING_PATHWAY: SOME_INFLUENCE  (influential=7/118, sign-flips=0, max%Δ=48.3)
+    • FOXO_SIGNALING_PATHWAY: SOME_INFLUENCE  (influential=6/108, sign-flips=0, max%Δ=51.5)
+    • ENDOMETRIAL_CANCER: SOME_INFLUENCE  (influential=4/49, sign-flips=0, max%Δ=62.6)
+    • PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_ACTION: SOME_INFLUENCE  (influential=4/86, sign-flips=0, max%Δ=62.3)
+    • MELANOGENESIS: SOME_INFLUENCE  (influential=4/77, sign-flips=0, max%Δ=32.6)
+    • GNRH_SECRETION: SOME_INFLUENCE  (influential=4/48, sign-flips=0, max%Δ=36.0)
+    • BREAST_CANCER: SOME_INFLUENCE  (influential=3/113, sign-flips=0, max%Δ=31.6)
+    • AMPHETAMINE_ADDICTION: SOME_INFLUENCE  (influential=2/45, sign-flips=0, max%Δ=33.4)
+    • AXON_GUIDANCE: SOME_INFLUENCE  (influential=2/150, sign-flips=0, max%Δ=40.5)
+    • CIRCADIAN_ENTRAINMENT: SOME_INFLUENCE  (influential=2/68, sign-flips=0, max%Δ=30.4)
+    • GASTRIC_CANCER: SOME_INFLUENCE  (influential=2/114, sign-flips=0, max%Δ=32.4)
+    • HIPPO_SIGNALING_PATHWAY: SOME_INFLUENCE  (influential=1/128, sign-flips=0, max%Δ=22.6)
+    • COCAINE_ADDICTION: SOME_INFLUENCE  (influential=1/33, sign-flips=0, max%Δ=33.4)
+    • CHOLINERGIC_SYNAPSE: SOME_INFLUENCE  (influential=1/85, sign-flips=0, max%Δ=26.3)
+    • ALCOHOLISM: SOME_INFLUENCE  (influential=1/81, sign-flips=0, max%Δ=24.0)
+    • RELAXIN_SIGNALING_PATHWAY: SOME_INFLUENCE  (influential=1/104, sign-flips=0, max%Δ=23.8)
+    • DOPAMINERGIC_SYNAPSE: ROBUST  (influential=0/100, sign-flips=0, max%Δ=19.1)
+    • NEUROTROPHIN_SIGNALING_PATHWAY: ROBUST  (influential=0/105, sign-flips=0, max%Δ=14.2)
+    • HUMAN_PAPILLOMAVIRUS_INFECTION: ROBUST  (influential=0/255, sign-flips=0, max%Δ=14.1)
+    • PI3K_AKT_SIGNALING_PATHWAY: ROBUST  (influential=0/262, sign-flips=0, max%Δ=11.6)
+    • PATHWAYS_IN_CANCER: ROBUST  (influential=0/415, sign-flips=0, max%Δ=15.0)
+    • RAS_SIGNALING_PATHWAY: ROBUST  (influential=0/178, sign-flips=0, max%Δ=15.8)
+    • RAP1_SIGNALING_PATHWAY: ROBUST  (influential=0/170, sign-flips=0, max%Δ=18.3)
+
+========================================================================================
+  [5] TISSUE CONSISTENCY & ATRIAL vs BLOOD
+========================================================================================
+  Genes with >=2 tissues and sign_consistency>=0.67: 528
+    • NACA         metaZ=+17.94  n_tissues=3  sign_consistency=1.00
+    • CFL2         metaZ=+16.58  n_tissues=3  sign_consistency=1.00
+    • FBXO32       metaZ=+14.60  n_tissues=3  sign_consistency=1.00
+    • ERBB2        metaZ=+14.47  n_tissues=3  sign_consistency=1.00
+    • IL6R         metaZ=+13.53  n_tissues=3  sign_consistency=1.00
+    • ESR2         metaZ=+12.55  n_tissues=2  sign_consistency=1.00
+    • SIRT1        metaZ=+12.10  n_tissues=3  sign_consistency=1.00
+    • SMARCAD1     metaZ=-10.36  n_tissues=3  sign_consistency=1.00
+    • WNT3         metaZ=+9.54  n_tissues=3  sign_consistency=1.00
+    • REST         metaZ=-9.01  n_tissues=3  sign_consistency=1.00
+    • MLST8        metaZ=+8.57  n_tissues=3  sign_consistency=1.00
+    • ACVR2A       metaZ=+8.48  n_tissues=3  sign_consistency=1.00
+    • ARNT2        metaZ=+8.43  n_tissues=3  sign_consistency=1.00
+    • ABLIM1       metaZ=-8.34  n_tissues=2  sign_consistency=1.00
+    • RPS6KB2      metaZ=-8.31  n_tissues=3  sign_consistency=1.00
+    • PPP1R1B      metaZ=+7.96  n_tissues=2  sign_consistency=1.00
+    • CCND2        metaZ=+7.68  n_tissues=2  sign_consistency=1.00
+    • GNA12        metaZ=-7.62  n_tissues=3  sign_consistency=1.00
+    • PXN          metaZ=+7.42  n_tissues=3  sign_consistency=1.00
+    • NFATC1       metaZ=-7.21  n_tissues=3  sign_consistency=1.00
+
+  Atrial vs whole-blood by pathway (mean tissue Z):
+    (atrial col: Z_af__Heart_Atrial_Appendage_spredixcan ; blood col: Z_af__Whole_Blood_spredixcan)
+      GNRH_SECRETION                           atrial=+1.17  blood=+0.17  atrial-pref=0.38  same-dir=0.57
+      AMPHETAMINE_ADDICTION                    atrial=+0.83  blood=+0.53  atrial-pref=0.52  same-dir=0.74
+      CIRCADIAN_ENTRAINMENT                    atrial=+0.73  blood=+0.06  atrial-pref=0.55  same-dir=0.55
+      DOPAMINERGIC_SYNAPSE                     atrial=+0.54  blood=+0.04  atrial-pref=0.52  same-dir=0.62
+      BREAST_CANCER                            atrial=+0.51  blood=+0.18  atrial-pref=0.45  same-dir=0.64
+      PI3K_AKT_SIGNALING_PATHWAY               atrial=+0.51  blood=+0.15  atrial-pref=0.43  same-dir=0.68
+      FOXO_SIGNALING_PATHWAY                   atrial=+0.51  blood=+0.01  atrial-pref=0.39  same-dir=0.77
+      AXON_GUIDANCE                            atrial=+0.49  blood=+0.15  atrial-pref=0.39  same-dir=0.64
+      CHOLINERGIC_SYNAPSE                      atrial=+0.42  blood=-0.15  atrial-pref=0.37  same-dir=0.63
+      HIPPO_SIGNALING_PATHWAY                  atrial=+0.41  blood=+0.18  atrial-pref=0.57  same-dir=0.61
+      NEUROTROPHIN_SIGNALING_PATHWAY           atrial=+0.37  blood=+0.19  atrial-pref=0.35  same-dir=0.62
+      RAS_SIGNALING_PATHWAY                    atrial=+0.34  blood=+0.10  atrial-pref=0.41  same-dir=0.61
+      ALCOHOLISM                               atrial=+0.33  blood=+0.11  atrial-pref=0.47  same-dir=0.63
+      ENDOMETRIAL_CANCER                       atrial=+0.31  blood=+0.14  atrial-pref=0.43  same-dir=0.67
+      COCAINE_ADDICTION                        atrial=+0.30  blood=+0.46  atrial-pref=0.53  same-dir=0.73
+
+========================================================================================
+  [6] PATHWAY GENE OVERLAP (module vs generic reuse)
+========================================================================================
+  Top overlapping pathway pairs (Jaccard):
+    • 0.633  (88 shared)  BREAST_CANCER  ∩  GASTRIC_CANCER
+    • 0.391  (43 shared)  CHOLINERGIC_SYNAPSE  ∩  CIRCADIAN_ENTRAINMENT
+    • 0.380  (52 shared)  CHOLINERGIC_SYNAPSE  ∩  RELAXIN_SIGNALING_PATHWAY
+    • 0.370  (44 shared)  ENDOMETRIAL_CANCER  ∩  GASTRIC_CANCER
+    • 0.355  (44 shared)  CIRCADIAN_ENTRAINMENT  ∩  DOPAMINERGIC_SYNAPSE
+    • 0.345  (20 shared)  AMPHETAMINE_ADDICTION  ∩  COCAINE_ADDICTION
+    • 0.341  (47 shared)  CHOLINERGIC_SYNAPSE  ∩  DOPAMINERGIC_SYNAPSE
+    • 0.340  (32 shared)  ALCOHOLISM  ∩  AMPHETAMINE_ADDICTION
+    • 0.339  (41 shared)  BREAST_CANCER  ∩  ENDOMETRIAL_CANCER
+    • 0.318  (84 shared)  RAP1_SIGNALING_PATHWAY  ∩  RAS_SIGNALING_PATHWAY
+    • 0.312  (43 shared)  ALCOHOLISM  ∩  DOPAMINERGIC_SYNAPSE
+    • 0.308  (48 shared)  DOPAMINERGIC_SYNAPSE  ∩  RELAXIN_SIGNALING_PATHWAY
+  → High Jaccard among signaling/cancer maps ⇒ shared backbone, not independent hits.
+
+========================================================================================
+  [7] CURATED PTSD-epi PANELS & AF OVERLAP (bridge)
+========================================================================================
+  Curated panel sizes (post-cap):
+    LITERATURE=35  PROMOTER_x_LIT=7  CORE_x_LIT=0  PROMOTER_DMG=0  DISC_DMG=0  CORE_DMG=0  UNION=35
+
+  Overlap of each panel with AF gene universes:
+    • LITERATURE (35) ∩ AF_all (1608) = 11  [ADCYAP1R1;BDNF;CLOCK;CNR1;COMT;CREB3;CRHR2;GRIN2A;NR3C1;OXTR;PCLO]
+    • LITERATURE (35) ∩ AF_prioritised (1179) = 8  [ADCYAP1R1;BDNF;CLOCK;CNR1;COMT;CREB3;GRIN2A;OXTR]
+    • PROMOTER_x_LIT (7) ∩ AF_all (1608) = 4  [BDNF;CNR1;GRIN2A;NR3C1]
+    • PROMOTER_x_LIT (7) ∩ AF_prioritised (1179) = 3  [BDNF;CNR1;GRIN2A]
+    • LITERATURE (35) ∩ AF_PI3K_AKT (262) = 2  [BDNF;CREB3]
+    • PROMOTER_x_LIT (7) ∩ AF_PI3K_AKT (262) = 1  [BDNF]
+
+========================================================================================
+  [8] ARE PTSD-PANEL GENES STRONGER IN AF? (label-permutation on max|Z|)
+========================================================================================
+    • LITERATURE: PTSD-labelled genes in AF universe=11  Δmean|Z|=-0.347  perm_p=0.5122
+    • PROMOTER_x_LIT: PTSD-labelled genes in AF universe=4  Δmean|Z|=-0.267  perm_p=0.7439
+    • PANEL_UNION: PTSD-labelled genes in AF universe=11  Δmean|Z|=-0.347  perm_p=0.5045
+  (Descriptive competitive test; NOT a genetic-correlation test.)
+
+========================================================================================
+  [9] CANDIDATE PTSD–AF BRIDGE GENES
+========================================================================================
+  Class counts: other=1178, AF_candidate_no_PTSD_overlap=419, PTSD_overlap_weak_AF=9, suggestive_bridge=2
+  2 high-priority/suggestive bridge gene(s):
+    • BDNF         |Z|max=3.10  n_pathways=7  panels=LIT,PROMx  sign_consistency=1.00  [suggestive_bridge]
+    • CREB3        |Z|max=2.32  n_pathways=14  panels=LIT  sign_consistency=1.00  [suggestive_bridge]
+
+  PI3K_AKT_SIGNALING_PATHWAY genes with PTSD overlap:
+    • BDNF         |Z|max=3.10  panels=LIT,PROMx
+    • CREB3        |Z|max=2.32  panels=LIT
+
+========================================================================================
+  [10] INTERPRETATION (locked to what these outputs support)
+========================================================================================
+  • Pathway level: report only cross-pathway FDR survivors as AF set enrichment;
+    everything else is suggestive.
+  • If PI3K-AKT signal is dominated by SHARED signaling genes and high inter-pathway
+    Jaccard, describe a PI3K/MAPK growth-survival MODULE, not a PI3K-exclusive result.
+  • Bridge genes: overlap with curated PTSD-epi panels = candidate molecular convergence,
+    NOT shared inherited architecture and NOT proof of PTSD→AF causation.
+  • Genome-wide r_g≈0 remains compatible with an environment-gated model: inherited AF
+    susceptibility defines the cardiac substrate; PTSD-related autonomic/endocrine/sleep/
+    inflammatory exposures may modulate clinical expression.
+
+========================================================================================
+  TALLY
+========================================================================================
+    Gene sets tested                 : 41
+    Cross-pathway FDR-significant    : 1
+    Suggestive pathways              : 25
+    Recurrent AF genes (prioritised) : 1179
+    Curated PTSD panel union         : 35
+    High/suggestive bridge genes     : 2
+========================================================================================

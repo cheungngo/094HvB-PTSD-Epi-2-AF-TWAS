@@ -1,0 +1,293 @@
+==========================================================================================
+  STAGE 4 MASTER SUMMARY — ROBUSTNESS / SENSITIVITY OF AF & PTSD-BRIDGE FINDINGS
+==========================================================================================
+  Source folder : /content/094HvB_results
+  Generated     : 2026-08-30 09:52:48
+  Gene table    : all_genes_all_genesets.csv  (6551 rows)
+  Meta-Z column : Z_af   |   tissue Z columns: 3
+  Effective tissues used : Heart_Atrial_Appendage_spredixcan, Heart_Left_Ventricle_spredixcan, Whole_Blood_spredixcan
+  Prioritised pathways   : 25  (source: downstream ranked table)
+  Influential genes      : 411
+  Bridge candidates      : BDNF, CREB3
+
+  THRESHOLDS / SETTINGS:
+    |Stouffer Z|>1.96 | perm p<0.05 | cross-pathway FDR<0.05
+    bootstrap: 1000/pathway (rank 2000); subsample frac=0.8
+    recurrence-matched PTSD null draws=10000; Jaccard cluster dist t=0.65
+
+  STATISTICAL CAVEAT:
+    Stage 4 re-uses cached gene-level TWAS Z; it does NOT generate independent
+    replication. Bootstrap resamples the SAME genes, so it tests distribution/
+    stability of a fixed signal, not out-of-sample validity.
+
+==========================================================================================
+  [1] LEAVE-ONE-TISSUE-OUT DIRECTION STABILITY
+==========================================================================================
+  Direction-stable across all tissue omissions : 25/25
+    PI3K_AKT_SIGNALING_PATHWAY: STABLE
+  Stable pathways:
+    • PI3K_AKT_SIGNALING_PATHWAY: full tissue-Z=+7.60
+    • DOPAMINERGIC_SYNAPSE: full tissue-Z=+6.62
+    • GNRH_SECRETION: full tissue-Z=+5.07
+    • CIRCADIAN_ENTRAINMENT: full tissue-Z=+5.09
+    • NEUROTROPHIN_SIGNALING_PATHWAY: full tissue-Z=+5.39
+    • AMPHETAMINE_ADDICTION: full tissue-Z=+5.49
+    • ALCOHOLISM: full tissue-Z=+4.27
+    • RAS_SIGNALING_PATHWAY: full tissue-Z=+4.79
+    • HUMAN_PAPILLOMAVIRUS_INFECTION: full tissue-Z=+4.06
+    • RELAXIN_SIGNALING_PATHWAY: full tissue-Z=+4.01
+    • PATHWAYS_IN_CANCER: full tissue-Z=+4.65
+    • BREAST_CANCER: full tissue-Z=+4.13
+    • CHOLINERGIC_SYNAPSE: full tissue-Z=+4.62
+    • GASTRIC_CANCER: full tissue-Z=+4.34
+    • COCAINE_ADDICTION: full tissue-Z=+3.72
+    • HIPPO_SIGNALING_PATHWAY: full tissue-Z=+4.28
+    • MELANOGENESIS: full tissue-Z=+3.03
+    • RAP1_SIGNALING_PATHWAY: full tissue-Z=+2.82
+    • ENDOMETRIAL_CANCER: full tissue-Z=+3.04
+    • AXON_GUIDANCE: full tissue-Z=+3.83
+
+==========================================================================================
+  [2] ALTERNATIVE TISSUE AGGREGATION (does Stouffer drive the result?)
+==========================================================================================
+    • PI3K_AKT_SIGNALING_PATHWAY: Stouffer=+7.60 Mean=+4.39 Median=+4.17 Cardiac=+4.79 Blood=+3.59 frac+=1.00
+    • DOPAMINERGIC_SYNAPSE: Stouffer=+6.62 Mean=+3.82 Median=+4.62 Cardiac=+5.18 Blood=+1.11 frac+=1.00
+    • GNRH_SECRETION: Stouffer=+5.07 Mean=+2.93 Median=+1.30 Cardiac=+3.74 Blood=+1.30 frac+=1.00
+    • CIRCADIAN_ENTRAINMENT: Stouffer=+5.09 Mean=+2.94 Median=+2.72 Cardiac=+4.17 Blood=+0.48 frac+=1.00
+    • NEUROTROPHIN_SIGNALING_PATHWAY: Stouffer=+5.39 Mean=+3.11 Median=+3.17 Cardiac=+3.86 Blood=+1.62 frac+=1.00
+    • AMPHETAMINE_ADDICTION: Stouffer=+5.49 Mean=+3.17 Median=+3.20 Cardiac=+3.79 Blood=+1.93 frac+=1.00
+    • ALCOHOLISM: Stouffer=+4.27 Mean=+2.47 Median=+2.15 Cardiac=+2.65 Blood=+2.10 frac+=1.00
+    • RAS_SIGNALING_PATHWAY: Stouffer=+4.79 Mean=+2.77 Median=+2.70 Cardiac=+2.86 Blood=+2.58 frac+=1.00
+    • HUMAN_PAPILLOMAVIRUS_INFECTION: Stouffer=+4.06 Mean=+2.34 Median=+2.65 Cardiac=+2.14 Blood=+2.76 frac+=1.00
+    • RELAXIN_SIGNALING_PATHWAY: Stouffer=+4.01 Mean=+2.31 Median=+3.05 Cardiac=+3.20 Blood=+0.53 frac+=1.00
+    • PATHWAYS_IN_CANCER: Stouffer=+4.65 Mean=+2.69 Median=+2.88 Cardiac=+3.28 Blood=+1.51 frac+=1.00
+    • BREAST_CANCER: Stouffer=+4.13 Mean=+2.38 Median=+2.75 Cardiac=+2.82 Blood=+1.51 frac+=1.00
+  → A finding is robust when direction persists across mean/median/cardiac-only.
+
+==========================================================================================
+  [3] GENE-LEVEL BOOTSTRAP STABILITY
+==========================================================================================
+  Per-pathway mean bootstrap fraction-positive (across tissues):
+    • PI3K_AKT_SIGNALING_PATHWAY: frac+=0.96 [Stable]
+    • RAS_SIGNALING_PATHWAY: frac+=0.91 [Stable]
+    • NEUROTROPHIN_SIGNALING_PATHWAY: frac+=0.91 [Stable]
+    • DOPAMINERGIC_SYNAPSE: frac+=0.90 [Stable]
+    • COCAINE_ADDICTION: frac+=0.90 [Moderate]
+    • AMPHETAMINE_ADDICTION: frac+=0.89 [Moderate]
+    • HUMAN_PAPILLOMAVIRUS_INFECTION: frac+=0.88 [Moderate]
+    • PATHWAYS_IN_CANCER: frac+=0.86 [Moderate]
+    • ALCOHOLISM: frac+=0.85 [Moderate]
+    • GASTRIC_CANCER: frac+=0.84 [Moderate]
+    • HIPPO_SIGNALING_PATHWAY: frac+=0.83 [Moderate]
+    • AXON_GUIDANCE: frac+=0.83 [Moderate]
+    • RELAXIN_SIGNALING_PATHWAY: frac+=0.82 [Moderate]
+    • CIRCADIAN_ENTRAINMENT: frac+=0.81 [Moderate]
+    • BREAST_CANCER: frac+=0.81 [Moderate]
+    • RAP1_SIGNALING_PATHWAY: frac+=0.79 [Moderate]
+    • CHOLINERGIC_SYNAPSE: frac+=0.78 [Moderate]
+    • MELANOGENESIS: frac+=0.78 [Moderate]
+    • GNRH_SECRETION: frac+=0.76 [Moderate]
+    • ENDOMETRIAL_CANCER: frac+=0.71 [Moderate]
+
+==========================================================================================
+  [4] PI3K_AKT_SIGNALING_PATHWAY: SHARED vs SPECIFIC GENE PARTITION
+==========================================================================================
+    all      : n≈189  mean Stouffer_Z(over tissues)=+4.39  mean frac+=0.56
+    shared   : n≈168  mean Stouffer_Z(over tissues)=+3.86  mean frac+=0.56
+    specific : n≈21  mean Stouffer_Z(over tissues)=+2.23  mean frac+=0.58
+  → Both shared and pathway-specific genes carry same-direction signal (module + specific support).
+
+==========================================================================================
+  [5] INFLUENCE-ADJUSTED PATHWAY DIRECTION (remove all influential genes)
+==========================================================================================
+  Direction preserved after removing 411 influential gene(s): 21/25
+    • PI3K_AKT_SIGNALING_PATHWAY: full=+4.39 adj=+2.40 [STABLE]
+    • DOPAMINERGIC_SYNAPSE: full=+3.82 adj=+1.62 [STABLE]
+    • GNRH_SECRETION: full=+2.93 adj=+0.31 [STABLE]
+    • CIRCADIAN_ENTRAINMENT: full=+2.94 adj=+0.23 [STABLE]
+    • NEUROTROPHIN_SIGNALING_PATHWAY: full=+3.11 adj=+0.94 [STABLE]
+    • AMPHETAMINE_ADDICTION: full=+3.17 adj=+0.48 [STABLE]
+    • ALCOHOLISM: full=+2.47 adj=+0.93 [STABLE]
+    • RAS_SIGNALING_PATHWAY: full=+2.77 adj=+1.00 [STABLE]
+    • HUMAN_PAPILLOMAVIRUS_INFECTION: full=+2.34 adj=+1.22 [STABLE]
+    • RELAXIN_SIGNALING_PATHWAY: full=+2.31 adj=+1.49 [STABLE]
+    • PATHWAYS_IN_CANCER: full=+2.69 adj=-0.15 [FLIP]
+    • BREAST_CANCER: full=+2.38 adj=-0.81 [FLIP]
+    • CHOLINERGIC_SYNAPSE: full=+2.67 adj=+0.66 [STABLE]
+    • GASTRIC_CANCER: full=+2.50 adj=+0.54 [STABLE]
+    • COCAINE_ADDICTION: full=+2.15 adj=+1.39 [STABLE]
+    • HIPPO_SIGNALING_PATHWAY: full=+2.47 adj=+1.20 [STABLE]
+    • MELANOGENESIS: full=+1.75 adj=-0.38 [FLIP]
+    • RAP1_SIGNALING_PATHWAY: full=+1.63 adj=+0.77 [STABLE]
+    • ENDOMETRIAL_CANCER: full=+1.76 adj=+0.66 [STABLE]
+    • AXON_GUIDANCE: full=+2.21 adj=+0.94 [STABLE]
+
+  Recurrent-hub leave-out tested for: RAF1, MAPK3, WNT3, GNB4, KCNJ5, ERBB2, CALM3, PPP1R1B, CGA, SIRT1, NFATC1, ESR2
+
+==========================================================================================
+  [6] PATHWAY REDUNDANCY (Jaccard clusters — effective # of signals)
+==========================================================================================
+  25 prioritised pathways collapse into ~22 redundancy cluster(s).
+    Cluster 1 (n=1): RAS_SIGNALING_PATHWAY
+    Cluster 2 (n=1): RAP1_SIGNALING_PATHWAY
+    Cluster 3 (n=1): NEUROTROPHIN_SIGNALING_PATHWAY
+    Cluster 4 (n=1): PI3K_AKT_SIGNALING_PATHWAY
+    Cluster 5 (n=1): HUMAN_PAPILLOMAVIRUS_INFECTION
+    Cluster 6 (n=1): PATHWAYS_IN_CANCER
+    Cluster 7 (n=2): BREAST_CANCER, GASTRIC_CANCER
+    Cluster 8 (n=1): ENDOMETRIAL_CANCER
+    Cluster 9 (n=1): SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_STEM_CELLS
+    Cluster 10 (n=1): HIPPO_SIGNALING_PATHWAY
+    Cluster 11 (n=1): FOXO_SIGNALING_PATHWAY
+    Cluster 12 (n=2): AMPHETAMINE_ADDICTION, COCAINE_ADDICTION
+    Cluster 13 (n=1): ALCOHOLISM
+    Cluster 14 (n=2): CIRCADIAN_ENTRAINMENT, DOPAMINERGIC_SYNAPSE
+    Cluster 15 (n=1): RELAXIN_SIGNALING_PATHWAY
+    Cluster 16 (n=1): CHOLINERGIC_SYNAPSE
+    Cluster 17 (n=1): MELANOGENESIS
+    Cluster 18 (n=1): OXYTOCIN_SIGNALING_PATHWAY
+    Cluster 19 (n=1): PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_ACTION
+    Cluster 20 (n=1): CAMP_SIGNALING_PATHWAY
+    Cluster 21 (n=1): GNRH_SECRETION
+    Cluster 22 (n=1): AXON_GUIDANCE
+  Highest-overlap pairs:
+    • J=0.617 (113 shared)  BREAST_CANCER ∩ GASTRIC_CANCER
+    • J=0.422 (35 shared)  AMPHETAMINE_ADDICTION ∩ COCAINE_ADDICTION
+    • J=0.363 (61 shared)  DOPAMINERGIC_SYNAPSE ∩ CIRCADIAN_ENTRAINMENT
+    • J=0.358 (53 shared)  DOPAMINERGIC_SYNAPSE ∩ AMPHETAMINE_ADDICTION
+    • J=0.355 (55 shared)  CIRCADIAN_ENTRAINMENT ∩ CHOLINERGIC_SYNAPSE
+    • J=0.344 (62 shared)  RELAXIN_SIGNALING_PATHWAY ∩ CHOLINERGIC_SYNAPSE
+    • J=0.335 (111 shared)  RAS_SIGNALING_PATHWAY ∩ RAP1_SIGNALING_PATHWAY
+    • J=0.327 (51 shared)  GASTRIC_CANCER ∩ ENDOMETRIAL_CANCER
+  → Report clusters, not raw pathway count, as independent signals.
+
+==========================================================================================
+  [7] CLUSTER-LEVEL FDR (one representative per redundancy cluster)
+==========================================================================================
+  2/22 cluster representative(s) survive cluster-level FDR<0.05:
+    • cluster 4: PI3K_AKT_SIGNALING_PATHWAY  Z=+7.22  perm_p=0.0012  cluster_FDR=0.0264
+    • cluster 14: DOPAMINERGIC_SYNAPSE  Z=+6.95  perm_p=0.0027  cluster_FDR=0.0297
+    • cluster 3: NEUROTROPHIN_SIGNALING_PATHWAY  Z=+5.40  perm_p=0.0155  cluster_FDR=0.08516
+    • cluster 1: RAS_SIGNALING_PATHWAY  Z=+4.90  perm_p=0.0267  cluster_FDR=0.08516
+    • cluster 12: AMPHETAMINE_ADDICTION  Z=+5.02  perm_p=0.0266  cluster_FDR=0.08516
+    • cluster 13: ALCOHOLISM  Z=+4.91  perm_p=0.0271  cluster_FDR=0.08516
+    • cluster 21: GNRH_SECRETION  Z=+5.50  perm_p=0.0153  cluster_FDR=0.08516
+    • cluster 7: BREAST_CANCER  Z=+4.23  perm_p=0.05869  cluster_FDR=0.1174
+    • cluster 6: PATHWAYS_IN_CANCER  Z=+4.33  perm_p=0.05029  cluster_FDR=0.1174
+    • cluster 15: RELAXIN_SIGNALING_PATHWAY  Z=+4.34  perm_p=0.05439  cluster_FDR=0.1174
+    • cluster 5: HUMAN_PAPILLOMAVIRUS_INFECTION  Z=+4.45  perm_p=0.0494  cluster_FDR=0.1174
+    • cluster 16: CHOLINERGIC_SYNAPSE  Z=+4.04  perm_p=0.07099  cluster_FDR=0.1302
+    • cluster 17: MELANOGENESIS  Z=+3.37  perm_p=0.1262  cluster_FDR=0.1983
+    • cluster 10: HIPPO_SIGNALING_PATHWAY  Z=+3.47  perm_p=0.1186  cluster_FDR=0.1983
+    • cluster 2: RAP1_SIGNALING_PATHWAY  Z=+3.25  perm_p=0.142  cluster_FDR=0.2082
+    • cluster 8: ENDOMETRIAL_CANCER  Z=+3.04  perm_p=0.1715  cluster_FDR=0.2358
+    • cluster 22: AXON_GUIDANCE  Z=+2.78  perm_p=0.2054  cluster_FDR=0.2658
+    • cluster 11: FOXO_SIGNALING_PATHWAY  Z=+2.44  perm_p=0.2691  cluster_FDR=0.3289
+    • cluster 9: SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_STEM_CELLS  Z=-2.12  perm_p=0.3316  cluster_FDR=0.3321
+    • cluster 18: OXYTOCIN_SIGNALING_PATHWAY  Z=+2.19  perm_p=0.3252  cluster_FDR=0.3321
+    • cluster 20: CAMP_SIGNALING_PATHWAY  Z=+2.18  perm_p=0.3321  cluster_FDR=0.3321
+    • cluster 19: PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_ACTION  Z=+2.29  perm_p=0.2992  cluster_FDR=0.3321
+
+==========================================================================================
+  [8] PATHWAY RANK STABILITY (bootstrap resampling)
+==========================================================================================
+    • GNRH_SECRETION: median rank=3 [1–20]  top5=0.68 top10=0.86
+    • DOPAMINERGIC_SYNAPSE: median rank=4 [1–22]  top5=0.59 top10=0.80
+    • CIRCADIAN_ENTRAINMENT: median rank=5 [1–23]  top5=0.55 top10=0.74
+    • CHOLINERGIC_SYNAPSE: median rank=8 [1–24]  top5=0.35 top10=0.62
+    • PI3K_AKT_SIGNALING_PATHWAY: median rank=8 [1–23]  top5=0.36 top10=0.66
+    • ALCOHOLISM: median rank=11 [1–25]  top5=0.24 top10=0.47
+    • NEUROTROPHIN_SIGNALING_PATHWAY: median rank=11 [2–24]  top5=0.15 top10=0.44
+    • FOXO_SIGNALING_PATHWAY: median rank=11 [1–25]  top5=0.25 top10=0.49
+    • RELAXIN_SIGNALING_PATHWAY: median rank=11 [1–25]  top5=0.24 top10=0.50
+    • PATHWAYS_IN_CANCER: median rank=12 [2–25]  top5=0.17 top10=0.43
+    • AXON_GUIDANCE: median rank=12 [2–25]  top5=0.17 top10=0.45
+    • AMPHETAMINE_ADDICTION: median rank=12 [1–25]  top5=0.23 top10=0.46
+    • BREAST_CANCER: median rank=13 [2–25]  top5=0.18 top10=0.41
+    • RAS_SIGNALING_PATHWAY: median rank=13 [2–25]  top5=0.16 top10=0.38
+    • OXYTOCIN_SIGNALING_PATHWAY: median rank=14 [2–25]  top5=0.14 top10=0.34
+    • HIPPO_SIGNALING_PATHWAY: median rank=14 [3–25]  top5=0.12 top10=0.32
+    • COCAINE_ADDICTION: median rank=16 [3–25]  top5=0.08 top10=0.27
+    • GASTRIC_CANCER: median rank=16 [4–25]  top5=0.07 top10=0.25
+    • HUMAN_PAPILLOMAVIRUS_INFECTION: median rank=17 [4–25]  top5=0.04 top10=0.19
+    • CAMP_SIGNALING_PATHWAY: median rank=17 [4–25]  top5=0.04 top10=0.19
+
+==========================================================================================
+  [9] PTSD–AF BRIDGE-GENE ROBUSTNESS
+==========================================================================================
+    • BDNF: appears in up to 7 pathway(s)/tissue; mean frac+=1.00; max|Z|=2.19; tissues with |Z|>1.96=14
+        after removing other influential genes: still in 7 pathway(s), mean frac+=1.00
+    • CREB3: appears in up to 14 pathway(s)/tissue; mean frac+=0.00; max|Z|=1.35; tissues with |Z|>1.96=0
+        after removing other influential genes: still in 14 pathway(s), mean frac+=0.00
+  → Candidates are hypothesis-generating; stability here ≠ shared inherited architecture.
+
+==========================================================================================
+  [10] RECURRENCE-MATCHED PTSD-PANEL NULL (competitive |Z| enrichment)
+==========================================================================================
+  PTSD-literature genes in AF universe : 11
+  Background genes                     : 1597
+  Recurrence bins                      : 5
+  Observed Δmean(max|Z|) PTSD−bg       : -0.347
+  Recurrence-matched permutation p     : 0.499
+  → No broad PTSD-panel enrichment after matching for pathway recurrence.
+    Correct statement: candidate convergence at individual genes only, not panel-wide.
+
+==========================================================================================
+  [11] ROBUSTNESS MATRIX (data-driven verdicts)
+==========================================================================================
+  CORE / robust        (7): PI3K_AKT_SIGNALING_PATHWAY, DOPAMINERGIC_SYNAPSE, GNRH_SECRETION, CIRCADIAN_ENTRAINMENT, NEUROTROPHIN_SIGNALING_PATHWAY, RAS_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE
+  Strong secondary     (14): AMPHETAMINE_ADDICTION, ALCOHOLISM, HUMAN_PAPILLOMAVIRUS_INFECTION, RELAXIN_SIGNALING_PATHWAY, GASTRIC_CANCER, COCAINE_ADDICTION, HIPPO_SIGNALING_PATHWAY, RAP1_SIGNALING_PATHWAY, ENDOMETRIAL_CANCER, AXON_GUIDANCE, FOXO_SIGNALING_PATHWAY, OXYTOCIN_SIGNALING_PATHWAY, CAMP_SIGNALING_PATHWAY, SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_STEM_CELLS
+  Suggestive           (4): PATHWAYS_IN_CANCER, BREAST_CANCER, MELANOGENESIS, PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_ACTION
+  Exploratory          (0): (none)
+
+  Full matrix (top rows):
+    • PI3K_AKT_SIGNALING_PATHWAY                     tissue=Stable           boot=Stable    infl=Stable     rank=Top-10 stable  [CORE / robust]
+    • DOPAMINERGIC_SYNAPSE                           tissue=Stable           boot=Stable    infl=Stable     rank=Top-5 stable   [CORE / robust]
+    • GNRH_SECRETION                                 tissue=Stable           boot=Moderate  infl=Stable     rank=Top-5 stable   [CORE / robust]
+    • CIRCADIAN_ENTRAINMENT                          tissue=Stable           boot=Moderate  infl=Stable     rank=Top-5 stable   [CORE / robust]
+    • NEUROTROPHIN_SIGNALING_PATHWAY                 tissue=Stable           boot=Stable    infl=Stable     rank=Variable       [CORE / robust]
+    • AMPHETAMINE_ADDICTION                          tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • ALCOHOLISM                                     tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • RAS_SIGNALING_PATHWAY                          tissue=Stable           boot=Stable    infl=Stable     rank=Variable       [CORE / robust]
+    • HUMAN_PAPILLOMAVIRUS_INFECTION                 tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • RELAXIN_SIGNALING_PATHWAY                      tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • PATHWAYS_IN_CANCER                             tissue=Stable           boot=Moderate  infl=Sensitive  rank=Variable       [Suggestive]
+    • BREAST_CANCER                                  tissue=Stable           boot=Moderate  infl=Sensitive  rank=Variable       [Suggestive]
+    • CHOLINERGIC_SYNAPSE                            tissue=Stable           boot=Moderate  infl=Stable     rank=Top-10 stable  [CORE / robust]
+    • GASTRIC_CANCER                                 tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • COCAINE_ADDICTION                              tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • HIPPO_SIGNALING_PATHWAY                        tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • MELANOGENESIS                                  tissue=Stable           boot=Moderate  infl=Sensitive  rank=Variable       [Suggestive]
+    • RAP1_SIGNALING_PATHWAY                         tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • ENDOMETRIAL_CANCER                             tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • AXON_GUIDANCE                                  tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • FOXO_SIGNALING_PATHWAY                         tissue=Stable           boot=Weak      infl=Stable     rank=Variable       [Strong secondary]
+    • PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_AC tissue=Stable           boot=Weak      infl=Sensitive  rank=Variable       [Suggestive]
+    • OXYTOCIN_SIGNALING_PATHWAY                     tissue=Stable           boot=Weak      infl=Stable     rank=Variable       [Strong secondary]
+    • CAMP_SIGNALING_PATHWAY                         tissue=Stable           boot=Moderate  infl=Stable     rank=Variable       [Strong secondary]
+    • SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_ tissue=Stable           boot=Weak      infl=Stable     rank=Variable       [Strong secondary]
+    • BRIDGE:BDNF                                    tissue=Stable           boot=n/a       infl=Stable     rank=n/a            [Hypothesis-generating bridge]
+    • BRIDGE:CREB3                                   tissue=Tissue-sensitive boot=n/a       infl=Stable     rank=n/a            [Hypothesis-generating bridge]
+
+==========================================================================================
+  [12] LOCKED INTERPRETATION
+==========================================================================================
+  • Treat CORE/robust pathways as the primary AF signalling module; report the
+    number of redundancy CLUSTERS, not the raw pathway count.
+  • Bridge genes are provisional convergence candidates: sensitivity-stable ≠ replicated,
+    and the recurrence-matched null gates any panel-wide PTSD claim.
+  • Bootstrap/leave-one-out here test internal stability of a fixed TWAS signal, not
+    out-of-sample validity; independent cohorts remain required for confirmation.
+
+==========================================================================================
+  TALLY
+==========================================================================================
+    Prioritised pathways carried forward : 25
+    Tissue-direction-stable pathways     : 25
+    Influence-direction-stable pathways  : 21
+    Redundancy clusters                  : 22
+    Cluster-FDR survivors                : 2
+    CORE / robust findings               : 7
+    Bridge candidates evaluated          : 2
+    Recurrence-matched PTSD null p       : 0.499
+==========================================================================================

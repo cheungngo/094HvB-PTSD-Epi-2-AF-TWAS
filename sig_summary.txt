@@ -1,0 +1,910 @@
+==============================================================================
+  SIGNIFICANT RESULTS SUMMARY
+  Source folder : /content/094HvB_results
+  Mode detected : multi-gene-set
+  Generated     : 2026-08-30 08:50:24
+==============================================================================
+
+  THRESHOLDS:
+    raw p-value             : < 0.05
+    FDR / global FDR        : < 0.05
+    Filter on FDR if avail. : True
+    |Stouffer Z|            : > 1.96
+    |Cohen's d|             : > 0.5
+    |Lin's CCC|             : > 0.5
+    Sign-concordance rate   : > 0.7
+    |Kendall τ|             : > 0.3
+    |Pearson r|             : > 0.3
+    |Rank-biserial r|       : > 0.3
+    include borderline      : False
+    top-N per section       : None
+
+==============================================================================
+  [1] PER-DISEASE ENRICHMENT
+==============================================================================
+  75 significant enrichment finding(s):
+
+    • [PI3K_AKT_SIGNALING_PATHWAY]  af  n=262  Stouffer Z=7.222 CI95=[2.89,11.62]  perm_p=0.0012  wilcoxon_p=0.007725
+        → perm_p=0.0012; wilcoxon_p=0.007725; |Stouffer|=7.22
+    • [DOPAMINERGIC_SYNAPSE]  af  n=100  Stouffer Z=6.946 CI95=[2.37,12.30]  perm_p=0.0027  wilcoxon_p=0.006017
+        → perm_p=0.0027; wilcoxon_p=0.006017; |Stouffer|=6.95
+    • [NEUROTROPHIN_SIGNALING_PATHWAY]  af [Heart_Left_Ventricle_spredixcan]  n=78  Stouffer Z=4.583  perm_p=NA  wilcoxon_p=0.004455
+        → wilcoxon_p=0.004455; |Stouffer|=4.58
+    • [VASCULAR_SMOOTH_MUSCLE_CONTRACTION]  af [Heart_Left_Ventricle_spredixcan]  n=78  Stouffer Z=3.339  perm_p=NA  wilcoxon_p=0.01222
+        → wilcoxon_p=0.01222; |Stouffer|=3.34
+    • [AMPHETAMINE_ADDICTION]  af [Heart_Left_Ventricle_spredixcan]  n=27  Stouffer Z=4.411  perm_p=NA  wilcoxon_p=0.01301
+        → wilcoxon_p=0.01301; |Stouffer|=4.41
+    • [GNRH_SECRETION]  af  n=48  Stouffer Z=5.503 CI95=[-0.96,12.42]  perm_p=0.0153  wilcoxon_p=0.05393
+        → perm_p=0.0153; |Stouffer|=5.50
+    • [NEUROTROPHIN_SIGNALING_PATHWAY]  af  n=105  Stouffer Z=5.395 CI95=[1.24,9.78]  perm_p=0.0155  wilcoxon_p=0.0401
+        → perm_p=0.0155; wilcoxon_p=0.0401; |Stouffer|=5.40
+    • [CIRCADIAN_ENTRAINMENT]  af  n=68  Stouffer Z=5.405 CI95=[0.15,10.82]  perm_p=0.0178  wilcoxon_p=0.03214
+        → perm_p=0.0178; wilcoxon_p=0.03214; |Stouffer|=5.41
+    • [GNRH_SECRETION]  af [Heart_Atrial_Appendage_spredixcan]  n=37  Stouffer Z=6.687  perm_p=NA  wilcoxon_p=0.0181
+        → wilcoxon_p=0.0181; |Stouffer|=6.69
+    • [CHOLINERGIC_SYNAPSE]  af [Heart_Left_Ventricle_spredixcan]  n=61  Stouffer Z=4.062  perm_p=NA  wilcoxon_p=0.01849
+        → wilcoxon_p=0.01849; |Stouffer|=4.06
+    • [PI3K_AKT_SIGNALING_PATHWAY]  af [Heart_Left_Ventricle_spredixcan]  n=195  Stouffer Z=5.388  perm_p=NA  wilcoxon_p=0.01893
+        → wilcoxon_p=0.01893; |Stouffer|=5.39
+    • [DOPAMINERGIC_SYNAPSE]  af [Heart_Left_Ventricle_spredixcan]  n=71  Stouffer Z=4.175  perm_p=NA  wilcoxon_p=0.0194
+        → wilcoxon_p=0.0194; |Stouffer|=4.18
+    • [AMPHETAMINE_ADDICTION]  af  n=45  Stouffer Z=5.018 CI95=[0.41,10.16]  perm_p=0.0266  wilcoxon_p=0.1343
+        → perm_p=0.0266; |Stouffer|=5.02
+    • [RAS_SIGNALING_PATHWAY]  af  n=178  Stouffer Z=4.896 CI95=[0.74,9.17]  perm_p=0.0267  wilcoxon_p=0.02669
+        → perm_p=0.0267; wilcoxon_p=0.02669; |Stouffer|=4.90
+    • [ALCOHOLISM]  af  n=81  Stouffer Z=4.907 CI95=[0.27,10.04]  perm_p=0.0271  wilcoxon_p=0.06551
+        → perm_p=0.0271; |Stouffer|=4.91
+    • [INSULIN_SECRETION]  af [Heart_Left_Ventricle_spredixcan]  n=44  Stouffer Z=3.322  perm_p=NA  wilcoxon_p=0.03459
+        → wilcoxon_p=0.03459; |Stouffer|=3.32
+    • [HIPPO_SIGNALING_PATHWAY]  af [Heart_Left_Ventricle_spredixcan]  n=84  Stouffer Z=4.266  perm_p=NA  wilcoxon_p=0.03893
+        → wilcoxon_p=0.03893; |Stouffer|=4.27
+    • [DOPAMINERGIC_SYNAPSE]  af [Heart_Atrial_Appendage_spredixcan]  n=77  Stouffer Z=5.676  perm_p=NA  wilcoxon_p=0.04854
+        → wilcoxon_p=0.04854; |Stouffer|=5.68
+    • [HUMAN_PAPILLOMAVIRUS_INFECTION]  af  n=255  Stouffer Z=4.448 CI95=[0.64,8.32]  perm_p=0.0494  wilcoxon_p=0.08388
+        → perm_p=0.0494; |Stouffer|=4.45
+    • [PATHWAYS_IN_CANCER]  af  n=415  Stouffer Z=4.329 CI95=[-0.10,8.78]  perm_p=0.05029  wilcoxon_p=0.2036
+        → |Stouffer|=4.33
+    • [RAP1_SIGNALING_PATHWAY]  af [Heart_Left_Ventricle_spredixcan]  n=124  Stouffer Z=2.576  perm_p=NA  wilcoxon_p=0.05288
+        → |Stouffer|=2.58
+    • [RELAXIN_SIGNALING_PATHWAY]  af  n=104  Stouffer Z=4.343 CI95=[-0.18,8.82]  perm_p=0.05439  wilcoxon_p=0.02234
+        → wilcoxon_p=0.02234; |Stouffer|=4.34
+    • [BREAST_CANCER]  af  n=113  Stouffer Z=4.232 CI95=[-1.13,9.82]  perm_p=0.05869  wilcoxon_p=0.2628
+        → |Stouffer|=4.23
+    • [RAS_SIGNALING_PATHWAY]  af [Whole_Blood_spredixcan]  n=117  Stouffer Z=2.234  perm_p=NA  wilcoxon_p=0.06229
+        → |Stouffer|=2.23
+    • [CHOLINERGIC_SYNAPSE]  af [Heart_Atrial_Appendage_spredixcan]  n=58  Stouffer Z=3.397  perm_p=NA  wilcoxon_p=0.06481
+        → |Stouffer|=3.40
+    • [HUMAN_PAPILLOMAVIRUS_INFECTION]  af [Whole_Blood_spredixcan]  n=184  Stouffer Z=2.732  perm_p=NA  wilcoxon_p=0.06539
+        → |Stouffer|=2.73
+    • [CHOLINERGIC_SYNAPSE]  af  n=85  Stouffer Z=4.039 CI95=[0.01,8.11]  perm_p=0.07099  wilcoxon_p=0.01704
+        → wilcoxon_p=0.01704; |Stouffer|=4.04
+    • [PI3K_AKT_SIGNALING_PATHWAY]  af [Whole_Blood_spredixcan]  n=180  Stouffer Z=3.545  perm_p=NA  wilcoxon_p=0.08119
+        → |Stouffer|=3.55
+    • [GASTRIC_CANCER]  af  n=114  Stouffer Z=3.846 CI95=[-0.98,8.62]  perm_p=0.08609  wilcoxon_p=0.1805
+        → |Stouffer|=3.85
+    • [PATHWAYS_IN_CANCER]  af [Heart_Left_Ventricle_spredixcan]  n=295  Stouffer Z=3.169  perm_p=NA  wilcoxon_p=0.08654
+        → |Stouffer|=3.17
+    • [NEUROTROPHIN_SIGNALING_PATHWAY]  af [Heart_Atrial_Appendage_spredixcan]  n=81  Stouffer Z=3.259  perm_p=NA  wilcoxon_p=0.087
+        → |Stouffer|=3.26
+    • [COCAINE_ADDICTION]  af  n=33  Stouffer Z=3.763 CI95=[0.52,7.32]  perm_p=0.09339  wilcoxon_p=0.0397
+        → wilcoxon_p=0.0397; |Stouffer|=3.76
+    • [CIRCADIAN_ENTRAINMENT]  af [Heart_Atrial_Appendage_spredixcan]  n=48  Stouffer Z=5.503  perm_p=NA  wilcoxon_p=0.09582
+        → |Stouffer|=5.50
+    • [RELAXIN_SIGNALING_PATHWAY]  af [Heart_Left_Ventricle_spredixcan]  n=79  Stouffer Z=2.610  perm_p=NA  wilcoxon_p=0.09973
+        → |Stouffer|=2.61
+    • [RELAXIN_SIGNALING_PATHWAY]  af [Heart_Atrial_Appendage_spredixcan]  n=76  Stouffer Z=2.818  perm_p=NA  wilcoxon_p=0.1051
+        → |Stouffer|=2.82
+    • [GASTRIC_CANCER]  af [Heart_Left_Ventricle_spredixcan]  n=75  Stouffer Z=4.004  perm_p=NA  wilcoxon_p=0.1168
+        → |Stouffer|=4.00
+    • [HIPPO_SIGNALING_PATHWAY]  af  n=128  Stouffer Z=3.473 CI95=[-0.29,7.49]  perm_p=0.1186  wilcoxon_p=0.2617
+        → |Stouffer|=3.47
+    • [MELANOGENESIS]  af  n=77  Stouffer Z=3.370 CI95=[-0.95,7.94]  perm_p=0.1262  wilcoxon_p=0.2607
+        → |Stouffer|=3.37
+    • [MELANOGENESIS]  af [Heart_Left_Ventricle_spredixcan]  n=56  Stouffer Z=2.552  perm_p=NA  wilcoxon_p=0.1352
+        → |Stouffer|=2.55
+    • [COCAINE_ADDICTION]  af [Whole_Blood_spredixcan]  n=24  Stouffer Z=2.393  perm_p=NA  wilcoxon_p=0.1355
+        → |Stouffer|=2.39
+    • [RAP1_SIGNALING_PATHWAY]  af  n=170  Stouffer Z=3.249 CI95=[-0.65,7.18]  perm_p=0.142  wilcoxon_p=0.04936
+        → wilcoxon_p=0.04936; |Stouffer|=3.25
+    • [OXYTOCIN_SIGNALING_PATHWAY]  af [Whole_Blood_spredixcan]  n=81  Stouffer Z=-2.490  perm_p=NA  wilcoxon_p=0.1477
+        → |Stouffer|=2.49
+    • [SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_STEM_CELLS]  af [Heart_Left_Ventricle_spredixcan]  n=81  Stouffer Z=-2.506  perm_p=NA  wilcoxon_p=0.1627
+        → |Stouffer|=2.51
+    • [CGMP_PKG_SIGNALING_PATHWAY]  af [Heart_Left_Ventricle_spredixcan]  n=101  Stouffer Z=2.659  perm_p=NA  wilcoxon_p=0.1659
+        → |Stouffer|=2.66
+    • [ENDOMETRIAL_CANCER]  af  n=49  Stouffer Z=3.040 CI95=[-2.33,8.79]  perm_p=0.1715  wilcoxon_p=0.6219
+        → |Stouffer|=3.04
+    • [RAS_SIGNALING_PATHWAY]  af [Heart_Left_Ventricle_spredixcan]  n=133  Stouffer Z=2.756  perm_p=NA  wilcoxon_p=0.1863
+        → |Stouffer|=2.76
+    • [AXON_GUIDANCE]  af [Heart_Atrial_Appendage_spredixcan]  n=117  Stouffer Z=2.840  perm_p=NA  wilcoxon_p=0.1973
+        → |Stouffer|=2.84
+    • [PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_ACTION]  af [Heart_Left_Ventricle_spredixcan]  n=61  Stouffer Z=2.902  perm_p=NA  wilcoxon_p=0.1976
+        → |Stouffer|=2.90
+    • [AXON_GUIDANCE]  af  n=150  Stouffer Z=2.780 CI95=[-1.50,7.35]  perm_p=0.2054  wilcoxon_p=0.3516
+        → |Stouffer|=2.78
+    • [HUMAN_PAPILLOMAVIRUS_INFECTION]  af [Heart_Left_Ventricle_spredixcan]  n=188  Stouffer Z=2.223  perm_p=NA  wilcoxon_p=0.211
+        → |Stouffer|=2.22
+    • [CUSHING_SYNDROME]  af [Heart_Left_Ventricle_spredixcan]  n=78  Stouffer Z=2.521  perm_p=NA  wilcoxon_p=0.2358
+        → |Stouffer|=2.52
+    • [PI3K_AKT_SIGNALING_PATHWAY]  af [Heart_Atrial_Appendage_spredixcan]  n=194  Stouffer Z=3.894  perm_p=NA  wilcoxon_p=0.236
+        → |Stouffer|=3.89
+    • [CIRCADIAN_ENTRAINMENT]  af [Heart_Left_Ventricle_spredixcan]  n=43  Stouffer Z=2.386  perm_p=NA  wilcoxon_p=0.2578
+        → |Stouffer|=2.39
+    • [GLUTAMATERGIC_SYNAPSE]  af [Heart_Left_Ventricle_spredixcan]  n=59  Stouffer Z=2.482  perm_p=NA  wilcoxon_p=0.2632
+        → |Stouffer|=2.48
+    • [FOXO_SIGNALING_PATHWAY]  af  n=108  Stouffer Z=2.442 CI95=[-3.04,8.53]  perm_p=0.2691  wilcoxon_p=0.7634
+        → |Stouffer|=2.44
+    • [MAPK_SIGNALING_PATHWAY]  af [Whole_Blood_spredixcan]  n=149  Stouffer Z=-2.601  perm_p=NA  wilcoxon_p=0.2937
+        → |Stouffer|=2.60
+    • [PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_ACTION]  af  n=86  Stouffer Z=2.295 CI95=[-2.38,7.15]  perm_p=0.2992  wilcoxon_p=0.3044
+        → |Stouffer|=2.29
+    • [OXYTOCIN_SIGNALING_PATHWAY]  af [Heart_Left_Ventricle_spredixcan]  n=87  Stouffer Z=2.022  perm_p=NA  wilcoxon_p=0.3252
+        → |Stouffer|=2.02
+    • [OXYTOCIN_SIGNALING_PATHWAY]  af  n=118  Stouffer Z=2.186 CI95=[-2.45,7.04]  perm_p=0.3252  wilcoxon_p=0.4375
+        → |Stouffer|=2.19
+    • [SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_STEM_CELLS]  af  n=104  Stouffer Z=-2.124 CI95=[-7.62,3.17]  perm_p=0.3316  wilcoxon_p=0.446
+        → |Stouffer|=2.12
+    • [CAMP_SIGNALING_PATHWAY]  af  n=163  Stouffer Z=2.180 CI95=[-2.55,6.91]  perm_p=0.3321  wilcoxon_p=0.2361
+        → |Stouffer|=2.18
+    • [ALCOHOLISM]  af [Whole_Blood_spredixcan]  n=65  Stouffer Z=2.073  perm_p=NA  wilcoxon_p=0.3384
+        → |Stouffer|=2.07
+    • [BREAST_CANCER]  af [Heart_Atrial_Appendage_spredixcan]  n=78  Stouffer Z=2.719  perm_p=NA  wilcoxon_p=0.3414
+        → |Stouffer|=2.72
+    • [BREAST_CANCER]  af [Heart_Left_Ventricle_spredixcan]  n=79  Stouffer Z=2.895  perm_p=NA  wilcoxon_p=0.3506
+        → |Stouffer|=2.90
+    • [CAMP_SIGNALING_PATHWAY]  af [Whole_Blood_spredixcan]  n=105  Stouffer Z=2.283  perm_p=NA  wilcoxon_p=0.3564
+        → |Stouffer|=2.28
+    • [COCAINE_ADDICTION]  af [Heart_Atrial_Appendage_spredixcan]  n=23  Stouffer Z=1.999  perm_p=NA  wilcoxon_p=0.3765
+        → |Stouffer|=2.00
+    • [RAS_SIGNALING_PATHWAY]  af [Heart_Atrial_Appendage_spredixcan]  n=134  Stouffer Z=2.154  perm_p=NA  wilcoxon_p=0.4043
+        → |Stouffer|=2.15
+    • [BASAL_CELL_CARCINOMA]  af [Heart_Left_Ventricle_spredixcan]  n=34  Stouffer Z=3.413  perm_p=NA  wilcoxon_p=0.4265
+        → |Stouffer|=3.41
+    • [PATHWAYS_IN_CANCER]  af [Heart_Atrial_Appendage_spredixcan]  n=308  Stouffer Z=2.898  perm_p=NA  wilcoxon_p=0.4634
+        → |Stouffer|=2.90
+    • [ALCOHOLISM]  af [Heart_Atrial_Appendage_spredixcan]  n=62  Stouffer Z=2.717  perm_p=NA  wilcoxon_p=0.4681
+        → |Stouffer|=2.72
+    • [AMPHETAMINE_ADDICTION]  af [Heart_Atrial_Appendage_spredixcan]  n=31  Stouffer Z=3.146  perm_p=NA  wilcoxon_p=0.5168
+        → |Stouffer|=3.15
+    • [GLUTAMATERGIC_SYNAPSE]  af [Whole_Blood_spredixcan]  n=53  Stouffer Z=-1.979  perm_p=NA  wilcoxon_p=0.5268
+        → |Stouffer|=1.98
+    • [HIPPO_SIGNALING_PATHWAY]  af [Heart_Atrial_Appendage_spredixcan]  n=94  Stouffer Z=2.061  perm_p=NA  wilcoxon_p=0.5962
+        → |Stouffer|=2.06
+    • [FOXO_SIGNALING_PATHWAY]  af [Heart_Atrial_Appendage_spredixcan]  n=80  Stouffer Z=3.148  perm_p=NA  wilcoxon_p=0.6315
+        → |Stouffer|=3.15
+    • [ENDOMETRIAL_CANCER]  af [Heart_Left_Ventricle_spredixcan]  n=37  Stouffer Z=3.176  perm_p=NA  wilcoxon_p=0.6331
+        → |Stouffer|=3.18
+
+==============================================================================
+  [2] DIFFERENTIAL TESTS (Kruskal-Wallis + pairwise)
+==============================================================================
+  (no differential_pairwise_*.csv files found)
+
+==============================================================================
+  [3] PROFILE PROXIMITY (Pearson / Spearman)
+==============================================================================
+  (no proximity_*.csv files found)
+
+==============================================================================
+  [4] PAIRWISE DISEASE STATISTICAL TESTS
+==============================================================================
+  (no pairwise_disease_stats_*.csv files found)
+
+==============================================================================
+  [5] CONCORDANCE METRICS (sign / CCC / Kendall τ)
+==============================================================================
+  (no pairwise files; concordance unavailable)
+
+==============================================================================
+  [6] GENE-LEVEL LOO INFLUENCE (flagged genes)
+==============================================================================
+  640 influential gene-disease entries:
+
+    [ALCOHOLISM] af:
+      • GNB4: Z=11.16, ΔStouffer=+1.22 (24.0%)
+    [AMPHETAMINE_ADDICTION] af:
+      • SIRT1: Z=12.10, ΔStouffer=+1.76 (33.4%)
+      • PPP1R1B: Z=7.96, ΔStouffer=+1.14 (21.6%)
+    [ARRHYTHMOGENIC_RIGHT_VENTRICULAR_CARDIOMYOPATHY] af:
+      • PKP2: Z=-7.90, ΔStouffer=-1.07 (64.8%)
+      • ITGA9: Z=6.03, ΔStouffer=+0.84 (51.2%)
+      • DSC2: Z=-4.71, ΔStouffer=-0.63 (38.3%)
+      • GJA1: Z=-4.57, ΔStouffer=-0.61 (37.1%)
+      • DES: Z=3.54, ΔStouffer=+0.50 (30.4%)
+      • ACTN3: Z=-3.26, ΔStouffer=-0.43 (26.2%)
+      • ITGA2B: Z=2.85, ΔStouffer=+0.41 (24.6%)
+      • CACNA1D: Z=-3.05, ΔStouffer=-0.40 (24.5%)
+    [AXON_GUIDANCE] af:
+      • CFL2: Z=16.58, ΔStouffer=+1.35 (40.5%)
+      • ABLIM1: Z=-8.34, ΔStouffer=-0.69 (20.9%)
+    [BASAL_CELL_CARCINOMA] af:
+      • WNT3: Z=9.54, ΔStouffer=+1.35 (108.6%) (SIGN-FLIP)
+      • CDKN1A: Z=5.34, ΔStouffer=+0.75 (60.4%)
+      • PTCH1: Z=4.86, ΔStouffer=+0.68 (54.8%)
+      • FZD3: Z=3.39, ΔStouffer=+0.47 (37.9%)
+      • SUFU: Z=-2.89, ΔStouffer=-0.43 (34.2%)
+      • POLK: Z=-2.85, ΔStouffer=-0.42 (33.8%)
+      • WNT4: Z=-2.73, ΔStouffer=-0.40 (32.3%)
+      • FZD7: Z=2.89, ΔStouffer=+0.40 (32.1%)
+      • WNT6: Z=2.70, ΔStouffer=+0.37 (30.0%)
+      • PTCH2: Z=-2.51, ΔStouffer=-0.37 (29.9%)
+      • FZD5: Z=-2.11, ΔStouffer=-0.31 (25.3%)
+      • WNT5A: Z=-2.09, ΔStouffer=-0.31 (25.1%)
+      • GADD45G: Z=2.17, ΔStouffer=+0.30 (23.9%)
+      • FZD4: Z=-1.98, ΔStouffer=-0.29 (23.7%)
+      • APC: Z=-1.88, ΔStouffer=-0.28 (22.6%)
+      • DDB2: Z=-1.85, ΔStouffer=-0.28 (22.3%)
+    [BREAST_CANCER] af:
+      • ERBB2: Z=14.47, ΔStouffer=+1.35 (31.6%)
+      • ESR2: Z=12.55, ΔStouffer=+1.17 (27.4%)
+      • WNT3: Z=9.54, ΔStouffer=+0.88 (20.7%)
+    [CALCIUM_SIGNALING_PATHWAY] af:
+      • CASQ2: Z=-17.21, ΔStouffer=-1.31 (138.5%)
+      • ERBB2: Z=14.47, ΔStouffer=+1.10 (115.9%) (SIGN-FLIP)
+      • CALM3: Z=6.17, ΔStouffer=+0.47 (49.2%)
+      • PLN: Z=-6.08, ΔStouffer=-0.47 (49.1%)
+      • FGFR2: Z=-5.36, ΔStouffer=-0.41 (43.4%)
+      • STIM1: Z=-4.58, ΔStouffer=-0.35 (37.1%)
+      • ADCY4: Z=4.39, ΔStouffer=+0.33 (35.0%)
+      • PPIF: Z=4.37, ΔStouffer=+0.33 (34.8%)
+      • VDAC2: Z=4.35, ΔStouffer=+0.33 (34.7%)
+      • ITPKC: Z=-4.25, ΔStouffer=-0.33 (34.4%)
+      • EDNRB: Z=3.86, ΔStouffer=+0.29 (30.7%)
+      • ADORA2B: Z=-3.74, ΔStouffer=-0.29 (30.3%)
+      • CACNA1D: Z=-3.05, ΔStouffer=-0.24 (24.8%)
+      • ADRB1: Z=3.08, ΔStouffer=+0.23 (24.4%)
+      • NOS3: Z=-3.00, ΔStouffer=-0.23 (24.4%)
+      • PPP3R1: Z=-2.86, ΔStouffer=-0.22 (23.2%)
+      • ADRA1A: Z=-2.79, ΔStouffer=-0.22 (22.7%)
+      • ORAI1: Z=2.62, ΔStouffer=+0.20 (20.7%)
+    [CAMP_SIGNALING_PATHWAY] af:
+      • RAF1: Z=8.02, ΔStouffer=+0.62 (27.4%)
+      • PPP1R1B: Z=7.96, ΔStouffer=+0.62 (27.2%)
+      • CGA: Z=-7.34, ΔStouffer=-0.58 (25.7%)
+      • NFATC1: Z=-7.21, ΔStouffer=-0.57 (25.2%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.51 (22.5%)
+      • EDN2: Z=-6.29, ΔStouffer=-0.50 (22.1%)
+      • PLN: Z=-6.08, ΔStouffer=-0.48 (21.3%)
+      • CALM3: Z=6.17, ΔStouffer=+0.48 (21.0%)
+      • HCN4: Z=-5.77, ΔStouffer=-0.46 (20.3%)
+    [CGMP_PKG_SIGNALING_PATHWAY] af:
+      • GTF2I: Z=10.07, ΔStouffer=+0.87 (42.2%)
+      • RAF1: Z=8.02, ΔStouffer=+0.69 (33.5%)
+      • GNA12: Z=-7.62, ΔStouffer=-0.67 (32.6%)
+      • NFATC1: Z=-7.21, ΔStouffer=-0.63 (30.8%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.56 (27.4%)
+      • PLN: Z=-6.08, ΔStouffer=-0.53 (26.0%)
+      • CALM3: Z=6.17, ΔStouffer=+0.53 (25.7%)
+      • ADORA1: Z=5.63, ΔStouffer=+0.48 (23.4%)
+    [CHOLINERGIC_SYNAPSE] af:
+      • GNB4: Z=11.16, ΔStouffer=+1.19 (26.3%)
+    [CIRCADIAN_ENTRAINMENT] af:
+      • KCNJ5: Z=14.09, ΔStouffer=+1.68 (30.4%)
+      • GNB4: Z=11.16, ΔStouffer=+1.32 (23.9%)
+    [CIRCADIAN_RHYTHM] af:
+      • BHLHE41: Z=-7.10, ΔStouffer=-1.45 (93.7%)
+      • PRKAB2: Z=-4.63, ΔStouffer=-0.93 (60.4%)
+      • BTRC: Z=3.15, ΔStouffer=+0.69 (44.7%)
+      • SKP1: Z=-2.69, ΔStouffer=-0.53 (34.1%)
+      • CSNK1D: Z=1.73, ΔStouffer=+0.39 (25.5%)
+      • CSNK1E: Z=1.47, ΔStouffer=+0.34 (22.0%)
+    [COCAINE_ADDICTION] af:
+      • PPP1R1B: Z=7.96, ΔStouffer=+1.35 (33.4%)
+    [COLORECTAL_CANCER] af:
+      • RPS6KB2: Z=-8.31, ΔStouffer=-0.97 (471.2%)
+      • RAF1: Z=8.02, ΔStouffer=+0.93 (453.6%) (SIGN-FLIP)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.75 (363.6%)
+      • MSH6: Z=-5.54, ΔStouffer=-0.65 (314.3%)
+      • CDKN1A: Z=5.34, ΔStouffer=+0.62 (301.9%) (SIGN-FLIP)
+      • BCL2L11: Z=4.57, ΔStouffer=+0.53 (258.0%) (SIGN-FLIP)
+      • SMAD4: Z=4.09, ΔStouffer=+0.47 (231.1%) (SIGN-FLIP)
+      • PIK3R3: Z=4.01, ΔStouffer=+0.46 (226.2%) (SIGN-FLIP)
+      • BAD: Z=3.94, ΔStouffer=+0.46 (222.4%) (SIGN-FLIP)
+      • AKT2: Z=3.81, ΔStouffer=+0.44 (215.1%) (SIGN-FLIP)
+      • GRB2: Z=-3.52, ΔStouffer=-0.41 (199.8%)
+      • POLK: Z=-2.85, ΔStouffer=-0.33 (162.0%)
+      • TGFBR1: Z=-2.60, ΔStouffer=-0.30 (147.9%)
+      • MAP2K2: Z=-2.53, ΔStouffer=-0.30 (143.8%)
+      • BCL2: Z=2.36, ΔStouffer=+0.27 (133.2%) (SIGN-FLIP)
+      • CASP9: Z=-2.34, ΔStouffer=-0.27 (132.9%)
+      • RPS6KB1: Z=-2.33, ΔStouffer=-0.27 (132.4%)
+      • PIK3R2: Z=2.32, ΔStouffer=+0.27 (130.9%) (SIGN-FLIP)
+      • BBC3: Z=-2.29, ΔStouffer=-0.27 (130.4%)
+      • EREG: Z=-2.28, ΔStouffer=-0.27 (129.9%)
+      • MTOR: Z=2.31, ΔStouffer=+0.27 (129.9%) (SIGN-FLIP)
+      • CCND1: Z=-2.26, ΔStouffer=-0.26 (128.9%)
+      • BIRC5: Z=2.29, ΔStouffer=+0.26 (128.9%) (SIGN-FLIP)
+      • GADD45G: Z=2.17, ΔStouffer=+0.25 (122.2%) (SIGN-FLIP)
+      • PIK3CD: Z=2.14, ΔStouffer=+0.25 (120.5%) (SIGN-FLIP)
+      • BRAF: Z=-2.09, ΔStouffer=-0.24 (119.0%)
+      • AREG: Z=2.09, ΔStouffer=+0.24 (117.8%) (SIGN-FLIP)
+      • FOS: Z=1.94, ΔStouffer=+0.22 (109.4%) (SIGN-FLIP)
+      • APC: Z=-1.88, ΔStouffer=-0.22 (107.0%)
+      • MLH1: Z=1.89, ΔStouffer=+0.22 (106.3%) (SIGN-FLIP)
+      • DDB2: Z=-1.85, ΔStouffer=-0.22 (105.3%)
+      • EGF: Z=-1.54, ΔStouffer=-0.18 (87.7%)
+      • TGFB1: Z=-1.53, ΔStouffer=-0.18 (87.5%)
+      • SMAD3: Z=-1.45, ΔStouffer=-0.17 (82.5%)
+      • AKT1: Z=1.42, ΔStouffer=+0.16 (79.5%)
+      • AXIN2: Z=-1.33, ΔStouffer=-0.16 (75.8%)
+      • RAC1: Z=1.34, ΔStouffer=+0.15 (75.1%)
+      • MAPK1: Z=-1.27, ΔStouffer=-0.15 (72.8%)
+      • GADD45B: Z=-1.22, ΔStouffer=-0.14 (69.9%)
+      • MAP2K1: Z=-1.21, ΔStouffer=-0.14 (69.1%)
+      • MAPK8: Z=-1.16, ΔStouffer=-0.14 (66.1%)
+      • RALGDS: Z=1.11, ΔStouffer=+0.13 (62.2%)
+      • RAC2: Z=1.07, ΔStouffer=+0.12 (59.8%)
+      • MSH2: Z=1.02, ΔStouffer=+0.12 (57.3%)
+      • TGFA: Z=-0.88, ΔStouffer=-0.10 (50.4%)
+      • RHOA: Z=-0.87, ΔStouffer=-0.10 (50.1%)
+      • SOS2: Z=0.86, ΔStouffer=+0.10 (48.2%)
+      • GADD45A: Z=-0.79, ΔStouffer=-0.09 (45.2%)
+      • PMAIP1: Z=0.79, ΔStouffer=+0.09 (44.0%)
+      • EGFR: Z=-0.74, ΔStouffer=-0.09 (42.7%)
+      • CASP3: Z=-0.74, ΔStouffer=-0.09 (42.6%)
+      • RAC3: Z=0.66, ΔStouffer=+0.07 (36.5%)
+      • BAX: Z=0.62, ΔStouffer=+0.07 (34.4%)
+      • RALA: Z=-0.60, ΔStouffer=-0.07 (34.4%)
+      • AKT3: Z=0.58, ΔStouffer=+0.07 (32.0%)
+      • LEF1: Z=-0.54, ΔStouffer=-0.06 (31.4%)
+      • SOS1: Z=0.56, ΔStouffer=+0.06 (31.0%)
+      • MSH3: Z=0.51, ΔStouffer=+0.06 (28.2%)
+      • TP53: Z=0.51, ΔStouffer=+0.06 (27.9%)
+      • GSK3B: Z=-0.46, ΔStouffer=-0.05 (26.5%)
+      • MAPK10: Z=0.47, ΔStouffer=+0.05 (25.8%)
+      • TGFB3: Z=0.43, ΔStouffer=+0.05 (23.9%)
+      • NRAS: Z=0.43, ΔStouffer=+0.05 (23.4%)
+      • PIK3CA: Z=0.37, ΔStouffer=+0.04 (20.1%)
+    [CUSHING_SYNDROME] af:
+      • WNT3: Z=9.54, ΔStouffer=+0.88 (202.6%) (SIGN-FLIP)
+      • WDR5B: Z=-8.21, ΔStouffer=-0.76 (175.1%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.59 (136.8%)
+      • ARNT: Z=-5.34, ΔStouffer=-0.49 (114.0%)
+      • CDKN1A: Z=5.34, ΔStouffer=+0.49 (113.3%) (SIGN-FLIP)
+      • AIP: Z=-4.74, ΔStouffer=-0.44 (101.2%)
+      • ADCY4: Z=4.39, ΔStouffer=+0.40 (93.0%)
+      • FZD3: Z=3.39, ΔStouffer=+0.31 (71.7%)
+      • POMC: Z=3.20, ΔStouffer=+0.29 (67.7%)
+      • CACNA1D: Z=-3.05, ΔStouffer=-0.28 (65.4%)
+      • FZD7: Z=2.89, ΔStouffer=+0.26 (61.0%)
+      • AGT: Z=-2.77, ΔStouffer=-0.26 (59.5%)
+      • AHR: Z=-2.76, ΔStouffer=-0.26 (59.1%)
+      • WNT4: Z=-2.73, ΔStouffer=-0.25 (58.4%)
+      • WNT6: Z=2.70, ΔStouffer=+0.25 (57.1%)
+      • CDK2: Z=2.65, ΔStouffer=+0.24 (56.0%)
+      • ORAI1: Z=2.62, ΔStouffer=+0.24 (55.3%)
+      • ADCY5: Z=2.60, ΔStouffer=+0.24 (55.0%)
+      • MAP2K2: Z=-2.53, ΔStouffer=-0.23 (54.2%)
+      • SP1: Z=2.43, ΔStouffer=+0.22 (51.2%)
+      • ADCY6: Z=-2.35, ΔStouffer=-0.22 (50.5%)
+      • CREB3: Z=-2.32, ΔStouffer=-0.22 (49.9%)
+      • CREB3L2: Z=-2.31, ΔStouffer=-0.21 (49.6%)
+      • CCND1: Z=-2.26, ΔStouffer=-0.21 (48.6%)
+      • ADCY7: Z=2.20, ΔStouffer=+0.20 (46.4%)
+      • PDE8A: Z=2.18, ΔStouffer=+0.20 (45.9%)
+      • FZD5: Z=-2.11, ΔStouffer=-0.20 (45.3%)
+      • WNT5A: Z=-2.09, ΔStouffer=-0.19 (44.9%)
+      • BRAF: Z=-2.09, ΔStouffer=-0.19 (44.9%)
+      • ITPR3: Z=2.12, ΔStouffer=+0.19 (44.6%)
+      • ATF4: Z=2.10, ΔStouffer=+0.19 (44.2%)
+      • RB1: Z=-2.04, ΔStouffer=-0.19 (43.9%)
+      • SCARB1: Z=-2.00, ΔStouffer=-0.19 (43.0%)
+      • KCNK3: Z=2.03, ΔStouffer=+0.19 (42.8%)
+      • FZD4: Z=-1.98, ΔStouffer=-0.18 (42.4%)
+      • APC: Z=-1.88, ΔStouffer=-0.17 (40.4%)
+      • CYP17A1: Z=1.91, ΔStouffer=+0.17 (40.3%)
+      • CREB3L4: Z=-1.83, ΔStouffer=-0.17 (39.3%)
+      • GNAQ: Z=1.82, ΔStouffer=+0.17 (38.2%)
+      • E2F2: Z=1.78, ΔStouffer=+0.16 (37.5%)
+      • CAMK2A: Z=1.77, ΔStouffer=+0.16 (37.3%)
+      • FZD1: Z=1.76, ΔStouffer=+0.16 (37.0%)
+      • FH: Z=-1.61, ΔStouffer=-0.15 (34.8%)
+      • CDKN1B: Z=1.58, ΔStouffer=+0.14 (33.2%)
+      • CCNE2: Z=-1.42, ΔStouffer=-0.13 (30.7%)
+      • LDLR: Z=-1.42, ΔStouffer=-0.13 (30.5%)
+      • CAMK2B: Z=-1.41, ΔStouffer=-0.13 (30.5%)
+      • PDE8B: Z=1.45, ΔStouffer=+0.13 (30.4%)
+      • DVL3: Z=1.43, ΔStouffer=+0.13 (30.1%)
+      • MEN1: Z=-1.39, ΔStouffer=-0.13 (30.0%)
+      • CDKN2A: Z=1.41, ΔStouffer=+0.13 (29.5%)
+      • WNT10B: Z=-1.36, ΔStouffer=-0.13 (29.3%)
+      • AXIN2: Z=-1.33, ΔStouffer=-0.12 (28.6%)
+      • WDR5: Z=-1.32, ΔStouffer=-0.12 (28.4%)
+      • WNT11: Z=-1.29, ΔStouffer=-0.12 (27.9%)
+      • PRKACB: Z=1.33, ΔStouffer=+0.12 (27.8%)
+      • CDK6: Z=-1.28, ΔStouffer=-0.12 (27.6%)
+      • MAPK1: Z=-1.27, ΔStouffer=-0.12 (27.5%)
+      • WNT9B: Z=1.29, ΔStouffer=+0.12 (27.1%)
+      • MAP2K1: Z=-1.21, ΔStouffer=-0.11 (26.1%)
+      • GNAI2: Z=-1.21, ΔStouffer=-0.11 (26.1%)
+      • ADCY2: Z=1.19, ΔStouffer=+0.11 (24.8%)
+      • CYP11A1: Z=1.18, ΔStouffer=+0.11 (24.7%)
+      • GNAS: Z=1.16, ΔStouffer=+0.11 (24.3%)
+      • GNAI1: Z=1.11, ΔStouffer=+0.10 (23.3%)
+      • CRHR2: Z=1.06, ΔStouffer=+0.10 (22.1%)
+      • CREB5: Z=1.04, ΔStouffer=+0.09 (21.7%)
+      • CYP11B1: Z=1.03, ΔStouffer=+0.09 (21.4%)
+      • PBX1: Z=-0.95, ΔStouffer=-0.09 (20.6%)
+    [ENDOMETRIAL_CANCER] af:
+      • ERBB2: Z=14.47, ΔStouffer=+2.05 (62.6%)
+      • RAF1: Z=8.02, ΔStouffer=+1.12 (34.2%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.96 (29.2%)
+      • CDKN1A: Z=5.34, ΔStouffer=+0.74 (22.5%)
+    [FOXO_SIGNALING_PATHWAY] af:
+      • FBXO32: Z=14.60, ΔStouffer=+1.40 (51.5%)
+      • SIRT1: Z=12.10, ΔStouffer=+1.16 (42.6%)
+      • RAF1: Z=8.02, ΔStouffer=+0.76 (28.1%)
+      • CCND2: Z=7.68, ΔStouffer=+0.73 (26.9%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.63 (23.3%)
+      • SLC2A4: Z=-6.40, ΔStouffer=-0.63 (23.2%)
+    [GASTRIC_CANCER] af:
+      • ERBB2: Z=14.47, ΔStouffer=+1.34 (32.4%)
+      • WNT3: Z=9.54, ΔStouffer=+0.88 (21.2%)
+    [GLUTAMATERGIC_SYNAPSE] af:
+      • GNB4: Z=11.16, ΔStouffer=+1.22 (75.2%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.71 (44.2%)
+      • PLA2G4B: Z=6.20, ΔStouffer=+0.67 (41.5%)
+      • GNB3: Z=-5.06, ΔStouffer=-0.56 (35.0%)
+      • ADCY4: Z=4.39, ΔStouffer=+0.47 (29.2%)
+      • GNB2: Z=4.25, ΔStouffer=+0.46 (28.3%)
+      • GNG3: Z=4.10, ΔStouffer=+0.44 (27.3%)
+      • SLC38A3: Z=-3.85, ΔStouffer=-0.43 (26.7%)
+      • SLC1A1: Z=-3.27, ΔStouffer=-0.37 (22.9%)
+      • GNG11: Z=-3.27, ΔStouffer=-0.37 (22.8%)
+      • CACNA1D: Z=-3.05, ΔStouffer=-0.34 (21.4%)
+      • PPP3R1: Z=-2.86, ΔStouffer=-0.32 (20.0%)
+    [GNRH_SECRETION] af:
+      • KCNJ5: Z=14.09, ΔStouffer=+2.00 (36.0%)
+      • ESR2: Z=12.55, ΔStouffer=+1.77 (32.0%)
+      • CGA: Z=-7.34, ΔStouffer=-1.13 (20.4%)
+      • RAF1: Z=8.02, ΔStouffer=+1.11 (20.1%)
+    [HEPATOCELLULAR_CARCINOMA] af:
+      • DPF3: Z=-9.66, ΔStouffer=-0.83 (958.5%) (SIGN-FLIP)
+      • WNT3: Z=9.54, ΔStouffer=+0.82 (947.1%)
+      • RPS6KB2: Z=-8.31, ΔStouffer=-0.71 (824.1%) (SIGN-FLIP)
+      • RAF1: Z=8.02, ΔStouffer=+0.69 (796.3%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.55 (635.6%) (SIGN-FLIP)
+      • SMARCB1: Z=-5.45, ΔStouffer=-0.47 (540.5%) (SIGN-FLIP)
+      • CDKN1A: Z=5.34, ΔStouffer=+0.46 (530.6%)
+      • SHC4: Z=4.92, ΔStouffer=+0.42 (488.2%)
+      • IGF1R: Z=-4.81, ΔStouffer=-0.41 (476.6%) (SIGN-FLIP)
+      • GSTO1: Z=-4.73, ΔStouffer=-0.40 (468.8%) (SIGN-FLIP)
+      • ARID2: Z=-4.45, ΔStouffer=-0.38 (441.2%) (SIGN-FLIP)
+      • SMAD4: Z=4.09, ΔStouffer=+0.35 (406.5%)
+      • GSTP1: Z=-4.03, ΔStouffer=-0.34 (399.7%) (SIGN-FLIP)
+      • PIK3R3: Z=4.01, ΔStouffer=+0.34 (397.9%)
+      • BAD: Z=3.94, ΔStouffer=+0.34 (391.2%)
+      • AKT2: Z=3.81, ΔStouffer=+0.33 (378.5%)
+      • FRAT2: Z=3.77, ΔStouffer=+0.32 (374.1%)
+      • ARID1B: Z=-3.72, ΔStouffer=-0.32 (368.8%) (SIGN-FLIP)
+      • GRB2: Z=-3.52, ΔStouffer=-0.30 (348.5%) (SIGN-FLIP)
+      • FZD3: Z=3.39, ΔStouffer=+0.29 (336.6%)
+      • NFE2L2: Z=3.06, ΔStouffer=+0.26 (304.0%)
+      • FZD7: Z=2.89, ΔStouffer=+0.25 (286.6%)
+      • POLK: Z=-2.85, ΔStouffer=-0.24 (282.3%) (SIGN-FLIP)
+      • WNT4: Z=-2.73, ΔStouffer=-0.23 (270.1%) (SIGN-FLIP)
+      • WNT6: Z=2.70, ΔStouffer=+0.23 (268.5%)
+      • TGFBR1: Z=-2.60, ΔStouffer=-0.22 (257.6%) (SIGN-FLIP)
+      • MAP2K2: Z=-2.53, ΔStouffer=-0.22 (250.5%) (SIGN-FLIP)
+      • GSTA4: Z=2.52, ΔStouffer=+0.22 (250.0%)
+      • SMARCA4: Z=-2.42, ΔStouffer=-0.21 (239.5%) (SIGN-FLIP)
+      • PIK3R2: Z=2.32, ΔStouffer=+0.20 (231.0%)
+      • RPS6KB1: Z=-2.33, ΔStouffer=-0.20 (230.5%) (SIGN-FLIP)
+      • MTOR: Z=2.31, ΔStouffer=+0.20 (229.1%)
+      • CCND1: Z=-2.26, ΔStouffer=-0.19 (224.3%) (SIGN-FLIP)
+      • SHC2: Z=2.19, ΔStouffer=+0.19 (217.9%)
+      • GADD45G: Z=2.17, ΔStouffer=+0.19 (215.7%)
+      • PIK3CD: Z=2.14, ΔStouffer=+0.18 (212.7%)
+      • FZD5: Z=-2.11, ΔStouffer=-0.18 (209.1%) (SIGN-FLIP)
+      • WNT5A: Z=-2.09, ΔStouffer=-0.18 (207.2%) (SIGN-FLIP)
+      • BRAF: Z=-2.09, ΔStouffer=-0.18 (207.0%) (SIGN-FLIP)
+      • RB1: Z=-2.04, ΔStouffer=-0.17 (202.4%) (SIGN-FLIP)
+      • IGF2: Z=2.00, ΔStouffer=+0.17 (198.8%)
+      • FZD4: Z=-1.98, ΔStouffer=-0.17 (195.6%) (SIGN-FLIP)
+      • GSTM2: Z=1.95, ΔStouffer=+0.17 (193.8%)
+      • APC: Z=-1.88, ΔStouffer=-0.16 (186.0%) (SIGN-FLIP)
+      • GSTO2: Z=1.86, ΔStouffer=+0.16 (185.4%)
+      • DDB2: Z=-1.85, ΔStouffer=-0.16 (183.0%) (SIGN-FLIP)
+      • CSNK1A1L: Z=1.78, ΔStouffer=+0.15 (177.3%)
+      • E2F2: Z=1.78, ΔStouffer=+0.15 (177.2%)
+      • FZD1: Z=1.76, ΔStouffer=+0.15 (174.7%)
+      • SMARCC2: Z=-1.76, ΔStouffer=-0.15 (174.1%) (SIGN-FLIP)
+      • TXNRD3: Z=-1.66, ΔStouffer=-0.14 (164.7%) (SIGN-FLIP)
+      • PLCG2: Z=-1.59, ΔStouffer=-0.14 (157.1%) (SIGN-FLIP)
+      • MGST1: Z=-1.57, ΔStouffer=-0.13 (155.3%) (SIGN-FLIP)
+      • TGFB1: Z=-1.53, ΔStouffer=-0.13 (151.8%) (SIGN-FLIP)
+      • LRP5: Z=1.51, ΔStouffer=+0.13 (150.2%)
+      • SMARCA2: Z=-1.49, ΔStouffer=-0.13 (147.7%) (SIGN-FLIP)
+      • PRKCA: Z=1.49, ΔStouffer=+0.13 (147.7%)
+      • SMAD3: Z=-1.45, ΔStouffer=-0.12 (143.0%) (SIGN-FLIP)
+      • DVL3: Z=1.43, ΔStouffer=+0.12 (142.7%)
+      • GSTM5: Z=1.43, ΔStouffer=+0.12 (142.3%)
+      • TERT: Z=1.42, ΔStouffer=+0.12 (140.9%)
+      • AKT1: Z=1.42, ΔStouffer=+0.12 (140.8%)
+      • CDKN2A: Z=1.41, ΔStouffer=+0.12 (139.9%)
+      • NQO1: Z=1.37, ΔStouffer=+0.12 (136.1%)
+      • MET: Z=-1.36, ΔStouffer=-0.12 (134.6%) (SIGN-FLIP)
+      • WNT10B: Z=-1.36, ΔStouffer=-0.12 (134.4%) (SIGN-FLIP)
+      • BRD7: Z=-1.34, ΔStouffer=-0.11 (132.4%) (SIGN-FLIP)
+      • AXIN2: Z=-1.33, ΔStouffer=-0.11 (131.2%) (SIGN-FLIP)
+      • WNT9B: Z=1.29, ΔStouffer=+0.11 (128.6%)
+      • WNT11: Z=-1.29, ΔStouffer=-0.11 (127.8%) (SIGN-FLIP)
+      • CDK6: Z=-1.28, ΔStouffer=-0.11 (126.5%) (SIGN-FLIP)
+      • MAPK1: Z=-1.27, ΔStouffer=-0.11 (126.1%) (SIGN-FLIP)
+      • SMARCD2: Z=1.24, ΔStouffer=+0.11 (123.2%)
+      • ARID1A: Z=1.24, ΔStouffer=+0.11 (122.9%)
+      • PBRM1: Z=-1.23, ΔStouffer=-0.10 (121.9%) (SIGN-FLIP)
+      • GADD45B: Z=-1.22, ΔStouffer=-0.10 (121.0%) (SIGN-FLIP)
+      • MAP2K1: Z=-1.21, ΔStouffer=-0.10 (119.6%) (SIGN-FLIP)
+      • GSTM3: Z=1.20, ΔStouffer=+0.10 (119.0%)
+      • TXNRD1: Z=-1.19, ΔStouffer=-0.10 (117.8%) (SIGN-FLIP)
+      • KEAP1: Z=1.11, ΔStouffer=+0.10 (111.0%)
+      • TXNRD2: Z=0.99, ΔStouffer=+0.09 (99.0%)
+      • PRKCB: Z=0.96, ΔStouffer=+0.08 (95.7%)
+      • SMARCD1: Z=-0.95, ΔStouffer=-0.08 (94.0%)
+      • LRP6: Z=0.94, ΔStouffer=+0.08 (93.6%)
+      • GSTM4: Z=0.92, ΔStouffer=+0.08 (91.3%)
+      • PHF10: Z=0.91, ΔStouffer=+0.08 (90.2%)
+      • FZD2: Z=0.90, ΔStouffer=+0.08 (89.4%)
+      • ACTB: Z=-0.90, ΔStouffer=-0.08 (88.9%)
+      • TGFA: Z=-0.88, ΔStouffer=-0.07 (86.8%)
+      • SOS2: Z=0.86, ΔStouffer=+0.07 (86.1%)
+      • MGST3: Z=-0.86, ΔStouffer=-0.07 (84.8%)
+      • ACTG1: Z=0.83, ΔStouffer=+0.07 (82.3%)
+      • BCL2L1: Z=-0.81, ΔStouffer=-0.07 (80.2%)
+      • DVL1: Z=0.79, ΔStouffer=+0.07 (79.2%)
+      • SMARCC1: Z=-0.79, ΔStouffer=-0.07 (78.5%)
+      • GADD45A: Z=-0.79, ΔStouffer=-0.07 (77.6%)
+      • E2F1: Z=0.77, ΔStouffer=+0.07 (77.2%)
+      • PLCG1: Z=0.75, ΔStouffer=+0.06 (75.0%)
+      • EGFR: Z=-0.74, ΔStouffer=-0.06 (73.3%)
+      • GSTA1: Z=-0.72, ΔStouffer=-0.06 (71.0%)
+      • FZD10: Z=0.66, ΔStouffer=+0.06 (65.4%)
+      • GSTM1: Z=0.66, ΔStouffer=+0.06 (65.4%)
+      • E2F3: Z=0.65, ΔStouffer=+0.06 (64.8%)
+      • SMARCE1: Z=0.64, ΔStouffer=+0.05 (63.6%)
+      • GSTT2B: Z=0.63, ΔStouffer=+0.05 (62.7%)
+      • MGST2: Z=0.63, ΔStouffer=+0.05 (62.4%)
+      • BAX: Z=0.62, ΔStouffer=+0.05 (61.9%)
+      • SHC1: Z=0.58, ΔStouffer=+0.05 (57.8%)
+      • AKT3: Z=0.58, ΔStouffer=+0.05 (57.6%)
+      • SOS1: Z=0.56, ΔStouffer=+0.05 (55.8%)
+      • LEF1: Z=-0.54, ΔStouffer=-0.05 (53.5%)
+      • TP53: Z=0.51, ΔStouffer=+0.04 (50.5%)
+      • GSK3B: Z=-0.46, ΔStouffer=-0.04 (44.9%)
+      • TGFB3: Z=0.43, ΔStouffer=+0.04 (43.5%)
+      • NRAS: Z=0.43, ΔStouffer=+0.04 (42.6%)
+      • DVL2: Z=0.41, ΔStouffer=+0.04 (40.9%)
+      • PIK3CA: Z=0.37, ΔStouffer=+0.03 (36.7%)
+      • SMARCD3: Z=-0.35, ΔStouffer=-0.03 (33.9%)
+      • CTNNB1: Z=0.31, ΔStouffer=+0.03 (30.8%)
+      • GAB1: Z=-0.27, ΔStouffer=-0.02 (26.9%)
+      • GSTA2: Z=-0.27, ΔStouffer=-0.02 (26.6%)
+      • PIK3CB: Z=-0.25, ΔStouffer=-0.02 (24.4%)
+      • WNT2B: Z=0.24, ΔStouffer=+0.02 (24.0%)
+      • BAK1: Z=0.24, ΔStouffer=+0.02 (23.7%)
+      • FZD6: Z=0.22, ΔStouffer=+0.02 (22.6%)
+      • APC2: Z=0.22, ΔStouffer=+0.02 (21.9%)
+      • WNT2: Z=-0.22, ΔStouffer=-0.02 (21.7%)
+      • HRAS: Z=-0.21, ΔStouffer=-0.02 (20.6%)
+    [HIPPO_SIGNALING_PATHWAY] af:
+      • WNT3: Z=9.54, ΔStouffer=+0.83 (22.6%)
+    [INSULIN_SECRETION] af:
+      • ADCY4: Z=4.39, ΔStouffer=+0.55 (28.6%)
+      • ATP1B2: Z=3.38, ΔStouffer=+0.42 (21.8%)
+      • CACNA1D: Z=-3.05, ΔStouffer=-0.41 (21.3%)
+      • KCNMB3: Z=3.26, ΔStouffer=+0.40 (21.0%)
+      • TRPM4: Z=-2.98, ΔStouffer=-0.40 (20.8%)
+    [MAPK_SIGNALING_PATHWAY] af:
+      • MAPT: Z=-14.74, ΔStouffer=-0.99 (83.0%)
+      • ERBB2: Z=14.47, ΔStouffer=+0.98 (82.0%)
+      • RAF1: Z=8.02, ΔStouffer=+0.54 (45.5%)
+      • FLNC: Z=-8.02, ΔStouffer=-0.54 (45.1%)
+      • GNA12: Z=-7.62, ΔStouffer=-0.51 (42.8%)
+      • NFATC1: Z=-7.21, ΔStouffer=-0.48 (40.5%)
+      • MAP3K3: Z=6.95, ΔStouffer=+0.47 (39.5%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.43 (36.0%)
+      • PLA2G4B: Z=6.20, ΔStouffer=+0.42 (35.2%)
+      • PPP5C: Z=-6.13, ΔStouffer=-0.41 (34.4%)
+      • MAP2K5: Z=5.95, ΔStouffer=+0.40 (33.8%)
+      • CRK: Z=5.76, ΔStouffer=+0.39 (32.8%)
+      • EFNA1: Z=5.67, ΔStouffer=+0.38 (32.3%)
+      • FGFR2: Z=-5.36, ΔStouffer=-0.36 (30.1%)
+      • MAPK14: Z=-4.99, ΔStouffer=-0.33 (28.0%)
+      • CD14: Z=-4.86, ΔStouffer=-0.32 (27.2%)
+      • IGF1R: Z=-4.81, ΔStouffer=-0.32 (26.9%)
+      • MRAS: Z=-4.60, ΔStouffer=-0.31 (25.7%)
+      • NF1: Z=-4.12, ΔStouffer=-0.27 (23.0%)
+      • EFNA3: Z=3.99, ΔStouffer=+0.27 (22.8%)
+      • MAP2K4: Z=-3.97, ΔStouffer=-0.26 (22.2%)
+      • AKT2: Z=3.81, ΔStouffer=+0.26 (21.8%)
+      • PAK2: Z=3.77, ΔStouffer=+0.26 (21.5%)
+    [MELANOGENESIS] af:
+      • WNT3: Z=9.54, ΔStouffer=+1.07 (32.6%)
+      • RAF1: Z=8.02, ΔStouffer=+0.90 (27.3%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.76 (23.0%)
+      • CALM3: Z=6.17, ΔStouffer=+0.69 (20.9%)
+    [MELANOMA] af:
+      • RAF1: Z=8.02, ΔStouffer=+1.10 (78.2%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.90 (64.2%)
+      • CDKN1A: Z=5.34, ΔStouffer=+0.73 (51.8%)
+      • IGF1R: Z=-4.81, ΔStouffer=-0.68 (48.4%)
+      • PIK3R3: Z=4.01, ΔStouffer=+0.54 (38.6%)
+      • BAD: Z=3.94, ΔStouffer=+0.53 (37.9%)
+      • AKT2: Z=3.81, ΔStouffer=+0.52 (36.7%)
+      • POLK: Z=-2.85, ΔStouffer=-0.41 (29.1%)
+      • MAP2K2: Z=-2.53, ΔStouffer=-0.36 (25.9%)
+      • CCND1: Z=-2.26, ΔStouffer=-0.33 (23.3%)
+      • FGF7: Z=2.43, ΔStouffer=+0.32 (23.1%)
+      • FGF18: Z=-2.15, ΔStouffer=-0.31 (22.2%)
+      • PIK3R2: Z=2.32, ΔStouffer=+0.31 (22.0%)
+      • MITF: Z=2.32, ΔStouffer=+0.31 (21.9%)
+      • BRAF: Z=-2.09, ΔStouffer=-0.30 (21.6%)
+      • RB1: Z=-2.04, ΔStouffer=-0.30 (21.1%)
+      • GADD45G: Z=2.17, ΔStouffer=+0.29 (20.5%)
+      • PIK3CD: Z=2.14, ΔStouffer=+0.28 (20.2%)
+    [NEUROACTIVE_LIGAND_RECEPTOR_INTERACTION] af:
+      • CHRNB1: Z=9.61, ΔStouffer=+0.70 (162.1%)
+      • CGA: Z=-7.34, ΔStouffer=-0.53 (123.3%) (SIGN-FLIP)
+      • THRB: Z=-7.26, ΔStouffer=-0.53 (121.9%) (SIGN-FLIP)
+      • EDN2: Z=-6.29, ΔStouffer=-0.46 (105.6%) (SIGN-FLIP)
+      • ADORA1: Z=5.63, ΔStouffer=+0.41 (95.0%)
+      • LTB4R: Z=-5.47, ΔStouffer=-0.40 (91.7%)
+      • CORT: Z=-5.37, ΔStouffer=-0.39 (90.1%)
+      • UCN2: Z=-5.17, ΔStouffer=-0.38 (86.8%)
+      • NPW: Z=-5.12, ΔStouffer=-0.37 (86.0%)
+      • CHRNA5: Z=4.68, ΔStouffer=+0.34 (79.1%)
+      • F2RL3: Z=-4.26, ΔStouffer=-0.31 (71.5%)
+      • NMB: Z=-4.22, ΔStouffer=-0.31 (70.7%)
+      • EDNRB: Z=3.86, ΔStouffer=+0.28 (65.2%)
+      • UCN: Z=3.80, ΔStouffer=+0.28 (64.3%)
+      • P2RY11: Z=3.78, ΔStouffer=+0.28 (63.8%)
+      • ADORA2B: Z=-3.74, ΔStouffer=-0.27 (62.7%)
+      • PRLR: Z=3.49, ΔStouffer=+0.25 (59.0%)
+      • GZMA: Z=3.38, ΔStouffer=+0.25 (57.1%)
+      • GHR: Z=3.32, ΔStouffer=+0.24 (56.1%)
+      • LPAR3: Z=3.30, ΔStouffer=+0.24 (55.8%)
+      • POMC: Z=3.20, ΔStouffer=+0.23 (54.1%)
+      • PTGER2: Z=3.17, ΔStouffer=+0.23 (53.6%)
+      • LPAR2: Z=3.13, ΔStouffer=+0.23 (53.0%)
+      • ADRB1: Z=3.08, ΔStouffer=+0.23 (52.1%)
+      • GABRR2: Z=2.98, ΔStouffer=+0.22 (50.5%)
+      • CHRNA10: Z=-2.94, ΔStouffer=-0.21 (49.3%)
+      • GLRB: Z=-2.92, ΔStouffer=-0.21 (48.9%)
+      • GPR35: Z=2.87, ΔStouffer=+0.21 (48.5%)
+      • ADRA1A: Z=-2.79, ΔStouffer=-0.20 (46.8%)
+      • AGT: Z=-2.77, ΔStouffer=-0.20 (46.4%)
+      • HTR4: Z=2.29, ΔStouffer=+0.17 (38.7%)
+      • GIPR: Z=-2.26, ΔStouffer=-0.16 (37.7%)
+      • GABRA4: Z=-2.26, ΔStouffer=-0.16 (37.7%)
+      • TSHR: Z=2.17, ΔStouffer=+0.16 (36.8%)
+      • CHRNA3: Z=1.98, ΔStouffer=+0.15 (33.6%)
+      • GRIN3B: Z=1.97, ΔStouffer=+0.14 (33.4%)
+      • PTGFR: Z=-1.98, ΔStouffer=-0.14 (33.0%)
+      • SCT: Z=1.93, ΔStouffer=+0.14 (32.7%)
+      • GNRH1: Z=1.87, ΔStouffer=+0.14 (31.7%)
+      • FPR2: Z=1.83, ΔStouffer=+0.13 (31.1%)
+      • SSTR2: Z=1.78, ΔStouffer=+0.13 (30.2%)
+      • F2: Z=-1.81, ΔStouffer=-0.13 (30.1%)
+      • SSTR5: Z=-1.78, ΔStouffer=-0.13 (29.7%)
+      • GAL: Z=-1.75, ΔStouffer=-0.13 (29.2%)
+      • GABRB1: Z=-1.73, ΔStouffer=-0.12 (28.9%)
+      • PTGDR: Z=-1.73, ΔStouffer=-0.12 (28.8%)
+      • ADRA1D: Z=1.69, ΔStouffer=+0.12 (28.8%)
+      • EDNRA: Z=1.69, ΔStouffer=+0.12 (28.8%)
+      • MC1R: Z=-1.69, ΔStouffer=-0.12 (28.1%)
+      • PTH1R: Z=1.65, ΔStouffer=+0.12 (28.1%)
+      • NPY5R: Z=-1.67, ΔStouffer=-0.12 (27.9%)
+      • HTR2B: Z=1.62, ΔStouffer=+0.12 (27.5%)
+      • LEPR: Z=1.59, ΔStouffer=+0.12 (27.1%)
+      • GABRA2: Z=-1.57, ΔStouffer=-0.11 (26.2%)
+      • GABRD: Z=1.51, ΔStouffer=+0.11 (25.8%)
+      • NTSR1: Z=1.51, ΔStouffer=+0.11 (25.6%)
+      • MCHR1: Z=1.50, ΔStouffer=+0.11 (25.6%)
+      • GRM6: Z=1.46, ΔStouffer=+0.11 (24.9%)
+      • F2RL2: Z=-1.47, ΔStouffer=-0.11 (24.5%)
+      • ADRB2: Z=-1.46, ΔStouffer=-0.10 (24.2%)
+      • HCRTR1: Z=1.42, ΔStouffer=+0.10 (24.1%)
+      • RLN2: Z=1.41, ΔStouffer=+0.10 (23.9%)
+      • HTR7: Z=1.39, ΔStouffer=+0.10 (23.7%)
+      • THRA: Z=-1.41, ΔStouffer=-0.10 (23.4%)
+      • S1PR5: Z=-1.38, ΔStouffer=-0.10 (23.0%)
+      • ADRA1B: Z=1.34, ΔStouffer=+0.10 (22.9%)
+      • SLURP1: Z=-1.37, ΔStouffer=-0.10 (22.8%)
+      • GRID1: Z=-1.36, ΔStouffer=-0.10 (22.6%)
+      • P2RY1: Z=-1.36, ΔStouffer=-0.10 (22.6%)
+      • F2RL1: Z=-1.34, ΔStouffer=-0.10 (22.3%)
+      • S1PR4: Z=-1.34, ΔStouffer=-0.10 (22.2%)
+      • RLN3: Z=1.30, ΔStouffer=+0.10 (22.1%)
+      • PTAFR: Z=-1.32, ΔStouffer=-0.10 (22.0%)
+      • GRIK5: Z=-1.30, ΔStouffer=-0.09 (21.7%)
+      • OPRK1: Z=1.26, ΔStouffer=+0.09 (21.5%)
+      • CHRNA2: Z=-1.28, ΔStouffer=-0.09 (21.3%)
+      • CHRM3: Z=1.24, ΔStouffer=+0.09 (21.2%)
+      • PENK: Z=-1.27, ΔStouffer=-0.09 (21.2%)
+      • NTSR2: Z=-1.23, ΔStouffer=-0.09 (20.4%)
+      • UTS2B: Z=-1.23, ΔStouffer=-0.09 (20.4%)
+    [OXYTOCIN_SIGNALING_PATHWAY] af:
+      • KCNJ5: Z=14.09, ΔStouffer=+1.29 (48.3%)
+      • RAF1: Z=8.02, ΔStouffer=+0.73 (27.3%)
+      • NFATC1: Z=-7.21, ΔStouffer=-0.68 (25.4%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.60 (22.6%)
+      • PLA2G4B: Z=6.20, ΔStouffer=+0.56 (21.0%)
+      • CALM3: Z=6.17, ΔStouffer=+0.56 (20.9%)
+      • MAP2K5: Z=5.95, ΔStouffer=+0.54 (20.1%)
+    [PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_ACTION] af:
+      • NACA: Z=17.94, ΔStouffer=+1.93 (62.3%)
+      • RAF1: Z=8.02, ΔStouffer=+0.85 (27.6%)
+      • GNA12: Z=-7.62, ΔStouffer=-0.84 (27.3%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.71 (23.1%)
+    [RELAXIN_SIGNALING_PATHWAY] af:
+      • GNB4: Z=11.16, ΔStouffer=+1.08 (23.8%)
+    [SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_STEM_CELLS] af:
+      • SMARCAD1: Z=-10.36, ΔStouffer=-1.01 (46.7%)
+      • WNT3: Z=9.54, ΔStouffer=+0.95 (43.9%)
+      • REST: Z=-9.01, ΔStouffer=-0.88 (40.5%)
+      • ACVR2A: Z=8.48, ΔStouffer=+0.85 (39.1%)
+      • RAF1: Z=8.02, ΔStouffer=+0.80 (37.0%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.62 (28.7%)
+      • FGFR2: Z=-5.36, ΔStouffer=-0.52 (23.9%)
+      • MAPK14: Z=-4.99, ΔStouffer=-0.48 (22.2%)
+      • IGF1R: Z=-4.81, ΔStouffer=-0.46 (21.4%)
+    [TRANSCRIPTIONAL_MISREGULATION_IN_CANCER] af:
+      • ARNT2: Z=8.43, ΔStouffer=+0.75 (47.8%)
+      • CCND2: Z=7.68, ΔStouffer=+0.69 (43.6%)
+      • CCNA2: Z=6.30, ΔStouffer=+0.57 (35.8%)
+      • ZBTB17: Z=-6.38, ΔStouffer=-0.56 (35.5%)
+      • CD40: Z=-5.96, ΔStouffer=-0.52 (33.1%)
+      • CDKN1A: Z=5.34, ΔStouffer=+0.48 (30.4%)
+      • BMP2K: Z=-5.03, ΔStouffer=-0.44 (27.9%)
+      • CD14: Z=-4.86, ΔStouffer=-0.42 (26.9%)
+      • IGF1R: Z=-4.81, ΔStouffer=-0.42 (26.6%)
+      • IGFBP3: Z=4.39, ΔStouffer=+0.40 (25.1%)
+      • PPARG: Z=4.32, ΔStouffer=+0.39 (24.7%)
+      • MLLT3: Z=-4.29, ΔStouffer=-0.37 (23.7%)
+      • SLC45A3: Z=-3.69, ΔStouffer=-0.32 (20.4%)
+    [VASCULAR_SMOOTH_MUSCLE_CONTRACTION] af:
+      • RAF1: Z=8.02, ΔStouffer=+0.79 (42.5%)
+      • GNA12: Z=-7.62, ΔStouffer=-0.77 (41.3%)
+      • MAPK3: Z=-6.41, ΔStouffer=-0.65 (34.8%)
+      • EDN2: Z=-6.29, ΔStouffer=-0.63 (34.2%)
+      • PLA2G4B: Z=6.20, ΔStouffer=+0.61 (32.7%)
+      • CALM3: Z=6.17, ΔStouffer=+0.60 (32.5%)
+      • ADCY4: Z=4.39, ΔStouffer=+0.43 (23.0%)
+      • NPPB: Z=4.29, ΔStouffer=+0.42 (22.5%)
+      • NPR2: Z=4.24, ΔStouffer=+0.41 (22.2%)
+      • PPP1R12A: Z=-3.84, ΔStouffer=-0.39 (21.1%)
+      • NPR1: Z=-3.82, ΔStouffer=-0.39 (21.0%)
+      • PPP1CA: Z=3.95, ΔStouffer=+0.38 (20.7%)
+      • ADORA2B: Z=-3.74, ΔStouffer=-0.38 (20.5%)
+    [WNT_SIGNALING_PATHWAY] af:
+      • WNT3: Z=9.54, ΔStouffer=+0.84 (394.5%)
+      • CCND2: Z=7.68, ΔStouffer=+0.68 (317.6%)
+      • NFATC1: Z=-7.21, ΔStouffer=-0.64 (297.3%) (SIGN-FLIP)
+      • RSPO3: Z=-4.94, ΔStouffer=-0.44 (203.5%) (SIGN-FLIP)
+      • SMAD4: Z=4.09, ΔStouffer=+0.36 (169.4%)
+      • SFRP5: Z=-4.07, ΔStouffer=-0.36 (167.7%) (SIGN-FLIP)
+      • EP300: Z=-3.96, ΔStouffer=-0.35 (163.3%) (SIGN-FLIP)
+      • FRAT2: Z=3.77, ΔStouffer=+0.33 (156.0%)
+      • FZD3: Z=3.39, ΔStouffer=+0.30 (140.3%)
+      • TLE3: Z=3.23, ΔStouffer=+0.29 (133.7%)
+      • BTRC: Z=3.15, ΔStouffer=+0.28 (130.5%)
+      • ROCK2: Z=-3.16, ΔStouffer=-0.28 (130.3%) (SIGN-FLIP)
+      • TLE2: Z=-2.92, ΔStouffer=-0.26 (120.3%) (SIGN-FLIP)
+      • FZD7: Z=2.89, ΔStouffer=+0.26 (119.6%)
+      • PPP3R1: Z=-2.86, ΔStouffer=-0.25 (117.6%) (SIGN-FLIP)
+      • NFATC3: Z=-2.84, ΔStouffer=-0.25 (116.7%) (SIGN-FLIP)
+      • TLE6: Z=-2.79, ΔStouffer=-0.25 (115.0%) (SIGN-FLIP)
+      • DAAM1: Z=2.74, ΔStouffer=+0.24 (113.7%)
+      • WNT4: Z=-2.73, ΔStouffer=-0.24 (112.2%) (SIGN-FLIP)
+      • WNT6: Z=2.70, ΔStouffer=+0.24 (112.0%)
+      • SKP1: Z=-2.69, ΔStouffer=-0.24 (110.6%) (SIGN-FLIP)
+      • NKD2: Z=-2.58, ΔStouffer=-0.23 (106.2%) (SIGN-FLIP)
+      • NKD1: Z=-2.28, ΔStouffer=-0.20 (93.9%)
+      • CCND1: Z=-2.26, ΔStouffer=-0.20 (93.1%)
+      • FZD5: Z=-2.11, ΔStouffer=-0.19 (86.8%)
+      • LGR4: Z=-2.09, ΔStouffer=-0.18 (86.0%)
+      • WNT5A: Z=-2.09, ΔStouffer=-0.18 (86.0%)
+      • CSNK2B: Z=-2.03, ΔStouffer=-0.18 (83.6%)
+      • FZD4: Z=-1.98, ΔStouffer=-0.17 (81.2%)
+      • NFATC4: Z=-1.96, ΔStouffer=-0.17 (80.5%)
+      • INVS: Z=1.94, ΔStouffer=+0.17 (80.4%)
+      • RNF43: Z=1.89, ΔStouffer=+0.17 (78.5%)
+      • LGR6: Z=1.89, ΔStouffer=+0.17 (78.3%)
+      • RSPO2: Z=-1.90, ΔStouffer=-0.17 (77.9%)
+      • CBY1: Z=1.87, ΔStouffer=+0.17 (77.8%)
+      • APC: Z=-1.88, ΔStouffer=-0.17 (77.2%)
+      • RUVBL1: Z=-1.82, ΔStouffer=-0.16 (74.9%)
+      • RSPO1: Z=1.79, ΔStouffer=+0.16 (74.2%)
+      • CSNK1A1L: Z=1.78, ΔStouffer=+0.16 (74.0%)
+      • CAMK2A: Z=1.77, ΔStouffer=+0.16 (73.6%)
+      • FZD1: Z=1.76, ΔStouffer=+0.16 (72.9%)
+      • CTNNBIP1: Z=1.74, ΔStouffer=+0.15 (72.3%)
+      • NLK: Z=-1.75, ΔStouffer=-0.15 (71.9%)
+      • BAMBI: Z=1.66, ΔStouffer=+0.15 (68.9%)
+      • PPP3CC: Z=-1.58, ΔStouffer=-0.14 (64.9%)
+      • VANGL2: Z=1.56, ΔStouffer=+0.14 (64.8%)
+      • LRP5: Z=1.51, ΔStouffer=+0.13 (62.8%)
+      • ZNRF3: Z=-1.51, ΔStouffer=-0.13 (62.2%)
+      • PPARD: Z=-1.51, ΔStouffer=-0.13 (61.8%)
+      • PRKCA: Z=1.49, ΔStouffer=+0.13 (61.7%)
+      • CSNK1E: Z=1.47, ΔStouffer=+0.13 (61.1%)
+      • DVL3: Z=1.43, ΔStouffer=+0.13 (59.6%)
+      • SMAD3: Z=-1.45, ΔStouffer=-0.13 (59.3%)
+      • CAMK2B: Z=-1.41, ΔStouffer=-0.12 (57.9%)
+      • MAP3K7: Z=-1.41, ΔStouffer=-0.12 (57.9%)
+      • DAAM2: Z=-1.40, ΔStouffer=-0.12 (57.4%)
+      • RSPO4: Z=1.38, ΔStouffer=+0.12 (57.4%)
+      • TBL1XR1: Z=-1.39, ΔStouffer=-0.12 (56.9%)
+      • SFRP1: Z=1.34, ΔStouffer=+0.12 (55.8%)
+      • WNT10B: Z=-1.36, ΔStouffer=-0.12 (55.7%)
+      • RAC1: Z=1.34, ΔStouffer=+0.12 (55.6%)
+      • PRKACB: Z=1.33, ΔStouffer=+0.12 (55.2%)
+      • AXIN2: Z=-1.33, ΔStouffer=-0.12 (54.4%)
+      • WNT9B: Z=1.29, ΔStouffer=+0.12 (53.8%)
+      • FBXW11: Z=1.28, ΔStouffer=+0.11 (53.1%)
+      • WNT11: Z=-1.29, ΔStouffer=-0.11 (53.0%)
+      • CSNK2A2: Z=-1.24, ΔStouffer=-0.11 (51.0%)
+      • PRICKLE2: Z=1.22, ΔStouffer=+0.11 (50.7%)
+      • CSNK2A1: Z=-1.21, ΔStouffer=-0.11 (49.5%)
+      • SFRP2: Z=1.18, ΔStouffer=+0.11 (49.2%)
+      • LGR5: Z=1.15, ΔStouffer=+0.10 (48.0%)
+      • MAPK8: Z=-1.16, ΔStouffer=-0.10 (47.4%)
+      • CXXC4: Z=1.13, ΔStouffer=+0.10 (46.9%)
+      • CTBP2: Z=-1.14, ΔStouffer=-0.10 (46.7%)
+      • SERPINF1: Z=-1.12, ΔStouffer=-0.10 (45.7%)
+      • RAC2: Z=1.07, ΔStouffer=+0.10 (44.5%)
+      • CACYBP: Z=-1.07, ΔStouffer=-0.09 (44.0%)
+      • PRICKLE4: Z=-1.02, ΔStouffer=-0.09 (41.5%)
+      • PRKCB: Z=0.96, ΔStouffer=+0.09 (40.0%)
+      • LRP6: Z=0.94, ΔStouffer=+0.08 (39.2%)
+      • FZD2: Z=0.90, ΔStouffer=+0.08 (37.5%)
+      • NFATC2: Z=0.88, ΔStouffer=+0.08 (36.6%)
+      • CAMK2D: Z=-0.89, ΔStouffer=-0.08 (36.2%)
+      • NOTUM: Z=0.86, ΔStouffer=+0.08 (35.9%)
+      • RHOA: Z=-0.87, ΔStouffer=-0.08 (35.6%)
+      • DVL1: Z=0.79, ΔStouffer=+0.07 (33.2%)
+      • SIAH1: Z=-0.73, ΔStouffer=-0.06 (29.6%)
+      • RYK: Z=0.67, ΔStouffer=+0.06 (28.0%)
+      • DKK2: Z=-0.68, ΔStouffer=-0.06 (27.6%)
+      • RAC3: Z=0.66, ΔStouffer=+0.06 (27.5%)
+      • FZD10: Z=0.66, ΔStouffer=+0.06 (27.5%)
+      • MMP7: Z=0.54, ΔStouffer=+0.05 (22.7%)
+      • LEF1: Z=-0.54, ΔStouffer=-0.05 (22.0%)
+      • TP53: Z=0.51, ΔStouffer=+0.05 (21.2%)
+      • SOX17: Z=0.50, ΔStouffer=+0.05 (21.2%)
+      • PRKACA: Z=0.48, ΔStouffer=+0.04 (20.3%)
+
+==============================================================================
+  [7] FAMILY-WISE FDR (pooled across all in-run p-values)
+==============================================================================
+  13 family-wise FDR-significant entries:
+
+    • [PI3K_AKT_SIGNALING_PATHWAY]  enrichment/permutation_p  [af]  p=0.0012  FDR=0.0024
+    • [DOPAMINERGIC_SYNAPSE]  enrichment/permutation_p  [af]  p=0.0027  FDR=0.0054
+    • [DOPAMINERGIC_SYNAPSE]  enrichment/wilcoxon_p  [af]  p=0.006017  FDR=0.006017
+    • [PI3K_AKT_SIGNALING_PATHWAY]  enrichment/wilcoxon_p  [af]  p=0.007725  FDR=0.007725
+    • [RAS_SIGNALING_PATHWAY]  enrichment/wilcoxon_p  [af]  p=0.02669  FDR=0.0267
+    • [RAS_SIGNALING_PATHWAY]  enrichment/permutation_p  [af]  p=0.0267  FDR=0.0267
+    • [GNRH_SECRETION]  enrichment/permutation_p  [af]  p=0.0153  FDR=0.0306
+    • [NEUROTROPHIN_SIGNALING_PATHWAY]  enrichment/permutation_p  [af]  p=0.0155  FDR=0.031
+    • [CIRCADIAN_ENTRAINMENT]  enrichment/permutation_p  [af]  p=0.0178  FDR=0.03214
+    • [CIRCADIAN_ENTRAINMENT]  enrichment/wilcoxon_p  [af]  p=0.03214  FDR=0.03214
+    • [CHOLINERGIC_SYNAPSE]  enrichment/wilcoxon_p  [af]  p=0.01704  FDR=0.03408
+    • [NEUROTROPHIN_SIGNALING_PATHWAY]  enrichment/wilcoxon_p  [af]  p=0.0401  FDR=0.0401
+    • [RELAXIN_SIGNALING_PATHWAY]  enrichment/wilcoxon_p  [af]  p=0.02234  FDR=0.04468
+
+==============================================================================
+  TOTAL HITS BY SECTION
+==============================================================================
+  1. Enrichment            : 75
+  2. Differential          : 0
+  3. Proximity             : 0
+  4. Pairwise stat tests   : 0
+  5. Concordance           : 0
+  6. Influential genes     : 640
+  7. Family-wise FDR       : 13
+  ───────────────────────────────
+  GRAND TOTAL              : 728
+
+==============================================================================

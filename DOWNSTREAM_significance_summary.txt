@@ -1,0 +1,328 @@
+====================================================================================
+  094HvB DOWNSTREAM SIGNIFICANCE SUMMARY (AF TWAS / KEGG gene sets)
+====================================================================================
+  Source folder : /content/094HvB_results
+  Generated     : 2026-08-30 09:04:02
+  Trait(s)      : af
+  Gene sets     : 41
+
+  RUN PARAMETERS (from manifest):
+    n_perm=10000  robust=True  bootstrap=True  n_boot=2000  seed=42
+    influence_threshold_pct=20.0
+
+  THRESHOLDS:
+    permutation p < 0.05 | Wilcoxon p < 0.05 | |Stouffer Z| > 1.96
+    cross-pathway BH-FDR < 0.05  (computed here across all pathways)
+    coverage >= 60.0%  and  n_genes_found >= 5 for a 'reliable' call
+
+  NOTE ON MULTIPLE TESTING:
+    The pipeline's family_wise_fdr_*.csv corrects only WITHIN each pathway
+    (its 2 enrichment p-values). The cross-pathway BH-FDR below pools the
+    permutation p across ALL pathways and is the correct genome-wide control.
+
+====================================================================================
+  [1] PATHWAYS SIGNIFICANT AFTER CROSS-PATHWAY FDR
+====================================================================================
+  1 pathway(s) survive cross-pathway FDR < 0.05:
+
+    • PI3K_AKT_SIGNALING_PATHWAY
+        Stouffer Z=7.222 CI95=[2.89,11.62]  mean|Z|=1.638  n=262/354  cov=74.0%
+        perm_p=0.0012  perm_FDR=0.0492  wilcoxon_p=0.007725
+
+====================================================================================
+  [2] NOMINALLY ENRICHED (perm p<0.05 or |Z|>1.96) NOT SURVIVING FDR
+====================================================================================
+  24 suggestive pathway(s):
+
+    • DOPAMINERGIC_SYNAPSE: Stouffer Z=6.946  perm_p=0.0027  perm_FDR=0.05535  cov=75.8%  n=100
+    • GNRH_SECRETION: Stouffer Z=5.503  perm_p=0.0153  perm_FDR=0.1389  cov=75.0%  n=48
+    • NEUROTROPHIN_SIGNALING_PATHWAY: Stouffer Z=5.395  perm_p=0.0155  perm_FDR=0.1389  cov=88.2%  n=105
+    • CIRCADIAN_ENTRAINMENT: Stouffer Z=5.405  perm_p=0.0178  perm_FDR=0.1389  cov=70.1%  n=68
+    • AMPHETAMINE_ADDICTION: Stouffer Z=5.018  perm_p=0.0266  perm_FDR=0.1389  cov=65.2%  n=45
+    • RAS_SIGNALING_PATHWAY: Stouffer Z=4.896  perm_p=0.0267  perm_FDR=0.1389  cov=76.7%  n=178
+    • ALCOHOLISM: Stouffer Z=4.907  perm_p=0.0271  perm_FDR=0.1389  cov=43.5%  n=81
+    • HUMAN_PAPILLOMAVIRUS_INFECTION: Stouffer Z=4.448  perm_p=0.0494  perm_FDR=0.2005  cov=77.0%  n=255
+    • PATHWAYS_IN_CANCER: Stouffer Z=4.329  perm_p=0.05029  perm_FDR=0.2005  cov=78.2%  n=415
+    • RELAXIN_SIGNALING_PATHWAY: Stouffer Z=4.343  perm_p=0.05439  perm_FDR=0.2005  cov=80.6%  n=104
+    • BREAST_CANCER: Stouffer Z=4.232  perm_p=0.05869  perm_FDR=0.2005  cov=76.9%  n=113
+    • CHOLINERGIC_SYNAPSE: Stouffer Z=4.039  perm_p=0.07099  perm_FDR=0.2239  cov=75.2%  n=85
+    • GASTRIC_CANCER: Stouffer Z=3.846  perm_p=0.08609  perm_FDR=0.2521  cov=76.5%  n=114
+    • COCAINE_ADDICTION: Stouffer Z=3.763  perm_p=0.09339  perm_FDR=0.2553  cov=67.3%  n=33
+    • HIPPO_SIGNALING_PATHWAY: Stouffer Z=3.473  perm_p=0.1186  perm_FDR=0.3039  cov=78.5%  n=128
+    • MELANOGENESIS: Stouffer Z=3.370  perm_p=0.1262  perm_FDR=0.3043  cov=76.2%  n=77
+    • RAP1_SIGNALING_PATHWAY: Stouffer Z=3.249  perm_p=0.142  perm_FDR=0.3234  cov=81.0%  n=170
+    • ENDOMETRIAL_CANCER: Stouffer Z=3.040  perm_p=0.1715  perm_FDR=0.37  cov=84.5%  n=49
+    • AXON_GUIDANCE: Stouffer Z=2.780  perm_p=0.2054  perm_FDR=0.421  cov=82.4%  n=150
+    • FOXO_SIGNALING_PATHWAY: Stouffer Z=2.442  perm_p=0.2691  perm_FDR=0.5253  cov=82.4%  n=108
+    • PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_ACTION: Stouffer Z=2.295  perm_p=0.2992  perm_FDR=0.5446  cov=81.1%  n=86
+    • OXYTOCIN_SIGNALING_PATHWAY: Stouffer Z=2.186  perm_p=0.3252  perm_FDR=0.5446  cov=76.6%  n=118
+    • SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_STEM_CELLS: Stouffer Z=-2.124  perm_p=0.3316  perm_FDR=0.5446  cov=72.7%  n=104
+    • CAMP_SIGNALING_PATHWAY: Stouffer Z=2.180  perm_p=0.3321  perm_FDR=0.5446  cov=75.5%  n=163
+
+====================================================================================
+  [3] CROSS-TISSUE CONSISTENCY (per-tissue Stouffer Z)
+====================================================================================
+    • PI3K_AKT_SIGNALING_PATHWAY: 3/3 tissue(s) with |Z|>1.96, mean Z=4.28, 100% positive
+          Heart_Left_Ventricle_spredixcan        Z=5.39
+          Heart_Atrial_Appendage_spredixcan      Z=3.89
+          Whole_Blood_spredixcan                 Z=3.55
+    • DOPAMINERGIC_SYNAPSE: 2/3 tissue(s) with |Z|>1.96, mean Z=3.65, 100% positive
+          Heart_Atrial_Appendage_spredixcan      Z=5.68
+          Heart_Left_Ventricle_spredixcan        Z=4.18
+          Whole_Blood_spredixcan                 Z=1.11
+    • GNRH_SECRETION: 1/3 tissue(s) with |Z|>1.96, mean Z=2.92, 100% positive
+          Heart_Atrial_Appendage_spredixcan      Z=6.69
+          Whole_Blood_spredixcan                 Z=1.34
+          Heart_Left_Ventricle_spredixcan        Z=0.73
+    • CIRCADIAN_ENTRAINMENT: 2/3 tissue(s) with |Z|>1.96, mean Z=2.79, 100% positive
+          Heart_Atrial_Appendage_spredixcan      Z=5.50
+          Heart_Left_Ventricle_spredixcan        Z=2.39
+          Whole_Blood_spredixcan                 Z=0.47
+    • NEUROTROPHIN_SIGNALING_PATHWAY: 2/3 tissue(s) with |Z|>1.96, mean Z=3.06, 100% positive
+          Heart_Left_Ventricle_spredixcan        Z=4.58
+          Heart_Atrial_Appendage_spredixcan      Z=3.26
+          Whole_Blood_spredixcan                 Z=1.35
+    • AMPHETAMINE_ADDICTION: 2/3 tissue(s) with |Z|>1.96, mean Z=3.11, 100% positive
+          Heart_Left_Ventricle_spredixcan        Z=4.41
+          Heart_Atrial_Appendage_spredixcan      Z=3.15
+          Whole_Blood_spredixcan                 Z=1.76
+    • ALCOHOLISM: 2/3 tissue(s) with |Z|>1.96, mean Z=2.19, 100% positive
+          Heart_Atrial_Appendage_spredixcan      Z=2.72
+          Whole_Blood_spredixcan                 Z=2.07
+          Heart_Left_Ventricle_spredixcan        Z=1.79
+    • RAS_SIGNALING_PATHWAY: 3/3 tissue(s) with |Z|>1.96, mean Z=2.38, 100% positive
+          Heart_Left_Ventricle_spredixcan        Z=2.76
+          Whole_Blood_spredixcan                 Z=2.23
+          Heart_Atrial_Appendage_spredixcan      Z=2.15
+    • HUMAN_PAPILLOMAVIRUS_INFECTION: 2/3 tissue(s) with |Z|>1.96, mean Z=2.18, 100% positive
+          Whole_Blood_spredixcan                 Z=2.73
+          Heart_Left_Ventricle_spredixcan        Z=2.22
+          Heart_Atrial_Appendage_spredixcan      Z=1.59
+    • RELAXIN_SIGNALING_PATHWAY: 2/3 tissue(s) with |Z|>1.96, mean Z=1.89, 100% positive
+          Heart_Atrial_Appendage_spredixcan      Z=2.82
+          Heart_Left_Ventricle_spredixcan        Z=2.61
+          Whole_Blood_spredixcan                 Z=0.24
+    • PATHWAYS_IN_CANCER: 2/3 tissue(s) with |Z|>1.96, mean Z=2.50, 100% positive
+          Heart_Left_Ventricle_spredixcan        Z=3.17
+          Heart_Atrial_Appendage_spredixcan      Z=2.90
+          Whole_Blood_spredixcan                 Z=1.44
+    • BREAST_CANCER: 2/3 tissue(s) with |Z|>1.96, mean Z=2.41, 100% positive
+          Heart_Left_Ventricle_spredixcan        Z=2.90
+          Heart_Atrial_Appendage_spredixcan      Z=2.72
+          Whole_Blood_spredixcan                 Z=1.60
+    • CHOLINERGIC_SYNAPSE: 2/3 tissue(s) with |Z|>1.96, mean Z=2.32, 67% positive
+          Heart_Left_Ventricle_spredixcan        Z=4.06
+          Heart_Atrial_Appendage_spredixcan      Z=3.40
+          Whole_Blood_spredixcan                 Z=-0.51
+    • GASTRIC_CANCER: 1/3 tissue(s) with |Z|>1.96, mean Z=2.43, 100% positive
+          Heart_Left_Ventricle_spredixcan        Z=4.00
+          Heart_Atrial_Appendage_spredixcan      Z=1.65
+          Whole_Blood_spredixcan                 Z=1.63
+    • COCAINE_ADDICTION: 2/3 tissue(s) with |Z|>1.96, mean Z=2.05, 100% positive
+          Whole_Blood_spredixcan                 Z=2.39
+          Heart_Atrial_Appendage_spredixcan      Z=2.00
+          Heart_Left_Ventricle_spredixcan        Z=1.76
+    • HIPPO_SIGNALING_PATHWAY: 2/3 tissue(s) with |Z|>1.96, mean Z=2.35, 100% positive
+          Heart_Left_Ventricle_spredixcan        Z=4.27
+          Heart_Atrial_Appendage_spredixcan      Z=2.06
+          Whole_Blood_spredixcan                 Z=0.73
+    • MELANOGENESIS: 1/3 tissue(s) with |Z|>1.96, mean Z=1.66, 100% positive
+          Heart_Left_Ventricle_spredixcan        Z=2.55
+          Heart_Atrial_Appendage_spredixcan      Z=1.57
+          Whole_Blood_spredixcan                 Z=0.87
+    • RAP1_SIGNALING_PATHWAY: 1/3 tissue(s) with |Z|>1.96, mean Z=1.53, 100% positive
+          Heart_Left_Ventricle_spredixcan        Z=2.58
+          Whole_Blood_spredixcan                 Z=1.49
+          Heart_Atrial_Appendage_spredixcan      Z=0.52
+    • ENDOMETRIAL_CANCER: 1/3 tissue(s) with |Z|>1.96, mean Z=1.68, 67% positive
+          Heart_Left_Ventricle_spredixcan        Z=3.18
+          Whole_Blood_spredixcan                 Z=1.91
+          Heart_Atrial_Appendage_spredixcan      Z=-0.04
+    • AXON_GUIDANCE: 1/3 tissue(s) with |Z|>1.96, mean Z=2.07, 100% positive
+          Heart_Atrial_Appendage_spredixcan      Z=2.84
+          Whole_Blood_spredixcan                 Z=1.71
+          Heart_Left_Ventricle_spredixcan        Z=1.65
+    • FOXO_SIGNALING_PATHWAY: 1/3 tissue(s) with |Z|>1.96, mean Z=1.45, 67% positive
+          Heart_Atrial_Appendage_spredixcan      Z=3.15
+          Heart_Left_Ventricle_spredixcan        Z=1.66
+          Whole_Blood_spredixcan                 Z=-0.45
+    • PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_ACTION: 1/3 tissue(s) with |Z|>1.96, mean Z=1.18, 67% positive
+          Heart_Left_Ventricle_spredixcan        Z=2.90
+          Whole_Blood_spredixcan                 Z=0.82
+          Heart_Atrial_Appendage_spredixcan      Z=-0.18
+    • OXYTOCIN_SIGNALING_PATHWAY: 2/3 tissue(s) with |Z|>1.96, mean Z=0.40, 67% positive
+          Whole_Blood_spredixcan                 Z=-2.49
+          Heart_Left_Ventricle_spredixcan        Z=2.02
+          Heart_Atrial_Appendage_spredixcan      Z=1.68
+    • CAMP_SIGNALING_PATHWAY: 1/3 tissue(s) with |Z|>1.96, mean Z=1.18, 67% positive
+          Whole_Blood_spredixcan                 Z=2.28
+          Heart_Atrial_Appendage_spredixcan      Z=1.45
+          Heart_Left_Ventricle_spredixcan        Z=-0.20
+    • SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_STEM_CELLS: 1/3 tissue(s) with |Z|>1.96, mean Z=-1.37, 0% positive
+          Heart_Left_Ventricle_spredixcan        Z=-2.51
+          Whole_Blood_spredixcan                 Z=-1.16
+          Heart_Atrial_Appendage_spredixcan      Z=-0.45
+
+====================================================================================
+  [4] LEAVE-ONE-OUT ROBUSTNESS (is a pathway one-gene driven?)
+====================================================================================
+    • PI3K_AKT_SIGNALING_PATHWAY: ROBUST (0 influential)
+    • DOPAMINERGIC_SYNAPSE: ROBUST (0 influential)
+    • GNRH_SECRETION: DRIVEN by outlier gene(s) (4 influential)
+          KCNJ5        Z=14.09  ΔStouffer=+2.00 (36.0%)
+          ESR2         Z=12.55  ΔStouffer=+1.77 (32.0%)
+          CGA          Z=-7.34  ΔStouffer=-1.13 (20.4%)
+          RAF1         Z=8.02  ΔStouffer=+1.11 (20.1%)
+    • CIRCADIAN_ENTRAINMENT: DRIVEN by outlier gene(s) (2 influential)
+          KCNJ5        Z=14.09  ΔStouffer=+1.68 (30.4%)
+          GNB4         Z=11.16  ΔStouffer=+1.32 (23.9%)
+    • NEUROTROPHIN_SIGNALING_PATHWAY: ROBUST (0 influential)
+    • AMPHETAMINE_ADDICTION: DRIVEN by outlier gene(s) (2 influential)
+          SIRT1        Z=12.10  ΔStouffer=+1.76 (33.4%)
+          PPP1R1B      Z=7.96  ΔStouffer=+1.14 (21.6%)
+    • ALCOHOLISM: DRIVEN by outlier gene(s) (1 influential)
+          GNB4         Z=11.16  ΔStouffer=+1.22 (24.0%)
+    • RAS_SIGNALING_PATHWAY: ROBUST (0 influential)
+    • HUMAN_PAPILLOMAVIRUS_INFECTION: ROBUST (0 influential)
+    • RELAXIN_SIGNALING_PATHWAY: DRIVEN by outlier gene(s) (1 influential)
+          GNB4         Z=11.16  ΔStouffer=+1.08 (23.8%)
+    • PATHWAYS_IN_CANCER: ROBUST (0 influential)
+    • BREAST_CANCER: DRIVEN by outlier gene(s) (3 influential)
+          ERBB2        Z=14.47  ΔStouffer=+1.35 (31.6%)
+          ESR2         Z=12.55  ΔStouffer=+1.17 (27.4%)
+          WNT3         Z=9.54  ΔStouffer=+0.88 (20.7%)
+    • CHOLINERGIC_SYNAPSE: DRIVEN by outlier gene(s) (1 influential)
+          GNB4         Z=11.16  ΔStouffer=+1.19 (26.3%)
+    • GASTRIC_CANCER: DRIVEN by outlier gene(s) (2 influential)
+          ERBB2        Z=14.47  ΔStouffer=+1.34 (32.4%)
+          WNT3         Z=9.54  ΔStouffer=+0.88 (21.2%)
+    • COCAINE_ADDICTION: DRIVEN by outlier gene(s) (1 influential)
+          PPP1R1B      Z=7.96  ΔStouffer=+1.35 (33.4%)
+    • HIPPO_SIGNALING_PATHWAY: DRIVEN by outlier gene(s) (1 influential)
+          WNT3         Z=9.54  ΔStouffer=+0.83 (22.6%)
+    • MELANOGENESIS: DRIVEN by outlier gene(s) (4 influential)
+          WNT3         Z=9.54  ΔStouffer=+1.07 (32.6%)
+          RAF1         Z=8.02  ΔStouffer=+0.90 (27.3%)
+          MAPK3        Z=-6.41  ΔStouffer=-0.76 (23.0%)
+          CALM3        Z=6.17  ΔStouffer=+0.69 (20.9%)
+    • RAP1_SIGNALING_PATHWAY: ROBUST (0 influential)
+    • ENDOMETRIAL_CANCER: DRIVEN by outlier gene(s) (4 influential)
+          ERBB2        Z=14.47  ΔStouffer=+2.05 (62.6%)
+          RAF1         Z=8.02  ΔStouffer=+1.12 (34.2%)
+          MAPK3        Z=-6.41  ΔStouffer=-0.96 (29.2%)
+          CDKN1A       Z=5.34  ΔStouffer=+0.74 (22.5%)
+    • AXON_GUIDANCE: DRIVEN by outlier gene(s) (2 influential)
+          CFL2         Z=16.58  ΔStouffer=+1.35 (40.5%)
+          ABLIM1       Z=-8.34  ΔStouffer=-0.69 (20.9%)
+    • FOXO_SIGNALING_PATHWAY: DRIVEN by outlier gene(s) (6 influential)
+          FBXO32       Z=14.60  ΔStouffer=+1.40 (51.5%)
+          SIRT1        Z=12.10  ΔStouffer=+1.16 (42.6%)
+          RAF1         Z=8.02  ΔStouffer=+0.76 (28.1%)
+          CCND2        Z=7.68  ΔStouffer=+0.73 (26.9%)
+          MAPK3        Z=-6.41  ΔStouffer=-0.63 (23.3%)
+    • PARATHYROID_HORMONE_SYNTHESIS_SECRETION_AND_ACTION: DRIVEN by outlier gene(s) (4 influential)
+          NACA         Z=17.94  ΔStouffer=+1.93 (62.3%)
+          RAF1         Z=8.02  ΔStouffer=+0.85 (27.6%)
+          GNA12        Z=-7.62  ΔStouffer=-0.84 (27.3%)
+          MAPK3        Z=-6.41  ΔStouffer=-0.71 (23.1%)
+    • OXYTOCIN_SIGNALING_PATHWAY: DRIVEN by outlier gene(s) (7 influential)
+          KCNJ5        Z=14.09  ΔStouffer=+1.29 (48.3%)
+          RAF1         Z=8.02  ΔStouffer=+0.73 (27.3%)
+          NFATC1       Z=-7.21  ΔStouffer=-0.68 (25.4%)
+          MAPK3        Z=-6.41  ΔStouffer=-0.60 (22.6%)
+          PLA2G4B      Z=6.20  ΔStouffer=+0.56 (21.0%)
+    • CAMP_SIGNALING_PATHWAY: DRIVEN by outlier gene(s) (9 influential)
+          RAF1         Z=8.02  ΔStouffer=+0.62 (27.4%)
+          PPP1R1B      Z=7.96  ΔStouffer=+0.62 (27.2%)
+          CGA          Z=-7.34  ΔStouffer=-0.58 (25.7%)
+          NFATC1       Z=-7.21  ΔStouffer=-0.57 (25.2%)
+          MAPK3        Z=-6.41  ΔStouffer=-0.51 (22.5%)
+    • SIGNALING_PATHWAYS_REGULATING_PLURIPOTENCY_OF_STEM_CELLS: DRIVEN by outlier gene(s) (9 influential)
+          SMARCAD1     Z=-10.36  ΔStouffer=-1.01 (46.7%)
+          WNT3         Z=9.54  ΔStouffer=+0.95 (43.9%)
+          REST         Z=-9.01  ΔStouffer=-0.88 (40.5%)
+          ACVR2A       Z=8.48  ΔStouffer=+0.85 (39.1%)
+          RAF1         Z=8.02  ΔStouffer=+0.80 (37.0%)
+
+====================================================================================
+  [5] RECURRENT DRIVER GENES ACROSS PRIORITISED PATHWAYS
+====================================================================================
+  324 gene(s) with |Z|>1.96; top recurrent:
+
+    • MAPK3: |Z|max=6.41, in 21 set(s)  [influential]
+          ALCOHOLISM, AXON_GUIDANCE, BREAST_CANCER, CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, CIRCADIAN_ENTRAINMENT, 
+    • RAF1: |Z|max=8.02, in 19 set(s)  [influential]
+          ALCOHOLISM, AXON_GUIDANCE, BREAST_CANCER, CAMP_SIGNALING_PATHWAY, ENDOMETRIAL_CANCER, FOXO_SIGNALING_PATHWAY, 
+    • PIK3R3: |Z|max=4.01, in 16 set(s)
+          AXON_GUIDANCE, BREAST_CANCER, CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, ENDOMETRIAL_CANCER, FOXO_SIGNALING_
+    • AKT2: |Z|max=3.81, in 16 set(s)
+          BREAST_CANCER, CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, DOPAMINERGIC_SYNAPSE, ENDOMETRIAL_CANCER, FOXO_SIG
+    • MAP2K2: |Z|max=2.53, in 16 set(s)
+          BREAST_CANCER, CAMP_SIGNALING_PATHWAY, ENDOMETRIAL_CANCER, FOXO_SIGNALING_PATHWAY, GASTRIC_CANCER, GNRH_SECRET
+    • PIK3R2: |Z|max=2.32, in 16 set(s)
+          AXON_GUIDANCE, BREAST_CANCER, CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, ENDOMETRIAL_CANCER, FOXO_SIGNALING_
+    • PIK3CD: |Z|max=2.14, in 16 set(s)
+          AXON_GUIDANCE, BREAST_CANCER, CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, ENDOMETRIAL_CANCER, FOXO_SIGNALING_
+    • ADCY5: |Z|max=2.60, in 13 set(s)
+          ALCOHOLISM, AMPHETAMINE_ADDICTION, CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, CIRCADIAN_ENTRAINMENT, COCAINE
+    • GRB2: |Z|max=3.52, in 12 set(s)
+          ALCOHOLISM, BREAST_CANCER, ENDOMETRIAL_CANCER, FOXO_SIGNALING_PATHWAY, GASTRIC_CANCER, HUMAN_PAPILLOMAVIRUS_IN
+    • CALM3: |Z|max=6.17, in 11 set(s)  [influential]
+          ALCOHOLISM, AMPHETAMINE_ADDICTION, CAMP_SIGNALING_PATHWAY, CIRCADIAN_ENTRAINMENT, DOPAMINERGIC_SYNAPSE, MELANO
+    • CREB3: |Z|max=2.32, in 11 set(s)
+          ALCOHOLISM, AMPHETAMINE_ADDICTION, CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, COCAINE_ADDICTION, DOPAMINERGI
+    • CALML4: |Z|max=2.32, in 11 set(s)
+          ALCOHOLISM, AMPHETAMINE_ADDICTION, CAMP_SIGNALING_PATHWAY, CIRCADIAN_ENTRAINMENT, DOPAMINERGIC_SYNAPSE, MELANO
+    • CREB3L2: |Z|max=2.31, in 11 set(s)
+          ALCOHOLISM, AMPHETAMINE_ADDICTION, CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, COCAINE_ADDICTION, DOPAMINERGI
+    • CALML6: |Z|max=2.23, in 11 set(s)
+          ALCOHOLISM, AMPHETAMINE_ADDICTION, CAMP_SIGNALING_PATHWAY, CIRCADIAN_ENTRAINMENT, DOPAMINERGIC_SYNAPSE, MELANO
+    • BRAF: |Z|max=2.09, in 10 set(s)
+          ALCOHOLISM, BREAST_CANCER, CAMP_SIGNALING_PATHWAY, ENDOMETRIAL_CANCER, FOXO_SIGNALING_PATHWAY, GASTRIC_CANCER,
+    • CDKN1A: |Z|max=5.34, in 9 set(s)  [influential]
+          BREAST_CANCER, ENDOMETRIAL_CANCER, FOXO_SIGNALING_PATHWAY, GASTRIC_CANCER, HUMAN_PAPILLOMAVIRUS_INFECTION, OXY
+    • ADCY4: |Z|max=4.39, in 9 set(s)
+          CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, CIRCADIAN_ENTRAINMENT, MELANOGENESIS, OXYTOCIN_SIGNALING_PATHWAY,
+    • ADCY6: |Z|max=2.35, in 9 set(s)
+          CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, CIRCADIAN_ENTRAINMENT, MELANOGENESIS, OXYTOCIN_SIGNALING_PATHWAY,
+    • CCND1: |Z|max=2.26, in 9 set(s)
+          BREAST_CANCER, ENDOMETRIAL_CANCER, FOXO_SIGNALING_PATHWAY, GASTRIC_CANCER, HIPPO_SIGNALING_PATHWAY, HUMAN_PAPI
+    • ADCY7: |Z|max=2.20, in 9 set(s)
+          CAMP_SIGNALING_PATHWAY, CHOLINERGIC_SYNAPSE, CIRCADIAN_ENTRAINMENT, MELANOGENESIS, OXYTOCIN_SIGNALING_PATHWAY,
+    • ATF4: |Z|max=2.10, in 9 set(s)
+          ALCOHOLISM, AMPHETAMINE_ADDICTION, CHOLINERGIC_SYNAPSE, COCAINE_ADDICTION, DOPAMINERGIC_SYNAPSE, NEUROTROPHIN_
+    • GNB4: |Z|max=11.16, in 8 set(s)  [influential]
+          ALCOHOLISM, CHOLINERGIC_SYNAPSE, CIRCADIAN_ENTRAINMENT, DOPAMINERGIC_SYNAPSE, PATHWAYS_IN_CANCER, PI3K_AKT_SIG
+    • GNB3: |Z|max=5.06, in 8 set(s)
+          ALCOHOLISM, CHOLINERGIC_SYNAPSE, CIRCADIAN_ENTRAINMENT, DOPAMINERGIC_SYNAPSE, PATHWAYS_IN_CANCER, PI3K_AKT_SIG
+    • GNB2: |Z|max=4.25, in 8 set(s)
+          ALCOHOLISM, CHOLINERGIC_SYNAPSE, CIRCADIAN_ENTRAINMENT, DOPAMINERGIC_SYNAPSE, PATHWAYS_IN_CANCER, PI3K_AKT_SIG
+    • GNG3: |Z|max=4.10, in 8 set(s)
+          ALCOHOLISM, CHOLINERGIC_SYNAPSE, CIRCADIAN_ENTRAINMENT, DOPAMINERGIC_SYNAPSE, PATHWAYS_IN_CANCER, PI3K_AKT_SIG
+
+====================================================================================
+  [6] RELIABILITY FLAGS (all pathways)
+====================================================================================
+  Pathways with coverage < 60.0% : 2
+  Pathways with n_genes  < 5    : 0
+  ⚠ Prioritised pathways that are ALSO low-reliability:
+      ALCOHOLISM: cov=43.5%, n=81
+
+====================================================================================
+  [7] ANALYSES NOT APPLICABLE (single trait present)
+====================================================================================
+  • proximity: no data (requires >=2 traits/diseases)
+  • differential: no data (requires >=2 traits/diseases)
+  • pairwise disease stats: no data (requires >=2 traits/diseases)
+  → Proximity, differential, pairwise-disease and concordance tests need
+    a second trait in the pipeline's dirs/labels. Re-run 094HvB with a
+    comparator to activate them; no gene-set rebuilding required.
+
+====================================================================================
+  TALLY
+====================================================================================
+    Gene sets tested                 : 41
+    Cross-pathway FDR-significant    : 1
+    Nominally enriched (no FDR)      : 24
+    Low-reliability among prioritised: 1
+====================================================================================
